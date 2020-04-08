@@ -1,4 +1,4 @@
-**P.A.T.C.H. - Updating System** is a rock-solid, professional, all-in-one, smart and clean solution to manage and distribute updates for your games and applications.
+**PATCH - Updating System** is a rock-solid, professional, all-in-one, smart and clean solution to manage and distribute updates for your games and applications.
 
 ## Platforms
 It is fully compatible with .NET Core, so it can run on all platforms .NET Core can run on. It comes with implementations for Unity3D, WPF, WinForms and commandline.
