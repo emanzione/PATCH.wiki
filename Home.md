@@ -1,4 +1,4 @@
-Welcome to the **P.A.T.C.H. - Updating System** documentation! Before diving into the software, I suggest to take a look at this manual.
+Welcome to the **PATCH - Updating System** documentation! Before diving into the software, I suggest to take a look at this manual.
 
 ## Contacts
 If you need help for the software or you just want to discuss about something related to it, just contact me.
