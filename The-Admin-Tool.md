@@ -32,9 +32,9 @@ It's a good time to upload files! Upload `0.1.0` folder, `builds_index.json` and
 ## The second version
 When you made enough changes to your game and you want to deploy a new version, just build your game again and put it in `App` folder. Go to `Admin Tool > Builds` again. This time you can notice that more options exist.
 Before proceeding, you should take a look at `Release type`. It regulates how the version number is increased and contains three options:
-* `Patch release`: with an previous version number of 2.3.6, a patch release will change the version number to 2.3.7. It is used for very little changes, hotfixes and similar stuff.
-* `Minor release`: with an previous version number of 2.3.6, a minor release will change the version number to 2.4.0. It is used for minor changes or additions to the existing functionalities.
-* `Major release`: with an previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
+* `Patch release`: with a previous version number of 2.3.6, a patch release will change the version number to 2.3.7. It is used for very little changes, hotfixes and similar stuff.
+* `Minor release`: with a previous version number of 2.3.6, a minor release will change the version number to 2.4.0. It is used for minor changes or additions to the existing functionalities.
+* `Major release`: with a previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
 
 Pick a release type accordingly to your needs and hit `Build new version` button. Again, after some computation the process will complete and you will find in your `Builds` folder a new version.
 
