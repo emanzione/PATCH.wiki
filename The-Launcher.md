@@ -17,6 +17,9 @@ Other settings you see in the screenshot are just for UI management.
 > ### Hint
 > If you need to deeper customize settings, take a look at the `Launcher.cs` script, in `CreateSettings` method. The `LauncherSettings` instance exposes multiple customizable settings you can tune to fit your needs.
 
+### Initialization on WPF
+If you are using the WPF Launcher, you can set Remote URL and other settings in `MainWindow.xaml.cs` in `CreateSettings` method.
+
 ## Customization
 LauncherMinimal and other scenes are just samples: you're encouraged to customize them. Also the Launcher.cs script is just a minimal sample of what you can do with the PATCH's API: feel free to edit it.
 
