@@ -23,4 +23,17 @@ LauncherMinimal and other scenes are just samples: you're encouraged to customiz
 The UI can be trivially customized with the Unity UI system (or with Visual Studio if you're using the WPF version).
 
 ## First launcher update
-When you are satisfied of your Launcher, it's time to build it. Place built files in `Updater` folder in your PATCH's workspace.
+When you are satisfied of your Launcher, it's time to build it. Place built files in `Updater` folder in your PATCH's workspace then go to `Admin Tool > Launcher`.
+
+Here just insert the `Launcher archive name` and the `Compression level` and hit `Build Launcher update`.
+
+When the process completes you will notice a new file in `Updater` folder: `updater_index.json`. It contains metadata for the Launcher update.
+PATCH also generated a compressed archive (it is in the root folder of PATCH workspace) that contains your Launcher, ready to be distributed to the clients.
+
+## Uploading the first update
+Just upload the whole Updater folder to your web server. That's it! :)
+
+## Testing the Launcher
+If you want to test the Launcher, just create a new folder and extract into it the content of the Launcher compressed archive.
+
+Run the extracted executable and check that everything is acting like you expect!
