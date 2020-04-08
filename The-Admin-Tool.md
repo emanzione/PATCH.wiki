@@ -2,10 +2,10 @@ Before you can start updating your game, you have to perform some initialization
 
 > ### Requirements
 > You will need a web server that can server files over HTTP. The Launcher's downloader does access files through direct URLs, like: http://yourIP/yourFolder/yourFile.exe, so make sure that your files host can serve them correctly!
-> You also will need the P.A.T.C.H. - Updating System package.
+> You also will need the PATCH - Updating System package.
 
 ## Initialization
-Go on `Window > P.A.T.C.H. > Admin Tool` or press `Alt + Shift + P`: this will initialize the workspace. If you now click on `Window > P.A.T.C.H. > Go to Workspace folder` or press `Alt + Shift + O` the workspace will open and you will see some new folders: `App`, `Builds`, `Patches`, `Updater`.
+Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initialize the workspace. If you now click on `Window > PATCH > Go to Workspace folder` or press `Alt + Shift + O` the workspace will open and you will see some new folders: `App`, `Builds`, `Patches`, `Updater`.
 
 > ### Commandline equivalent
 > Run the command `.\MHLab.Patch.Admin.exe --init`: this will initialize the workspace. You will find an `App` folder in the same folder.
