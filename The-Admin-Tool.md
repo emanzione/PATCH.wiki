@@ -38,5 +38,21 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 
 Pick a release type accordingly to your needs and hit `Build new version` button. Again, after some computation the process will complete and you will find in your `Builds` folder a new version.
 
-## Generating a patch
-At this point you have two versions of your game. 
+> ### Hint
+> You can avoid to upload all versions you build. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the repair functionality. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch cannot be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is restored.
+> Remember: when you want to upload a new build, you must upload always version-specific files and folders (`0.1.1` folder and `build_0.1.1.json`, for example), but also the index file (`builds_index.json`). 
+
+## Generating the first patch
+At this point you have two versions of your game. It's time to generate a patch between them: in this way updating from the old version to the new one will be a breeze.
+Go to `Admin Tool > Patches`. Set the version from / version to (it is automatically set on last two versions, for your convenience) and the compression level, then hit `Build new patch` button.
+
+> ### Hint
+> The compression level can go from 1 to 9. It impacts how strong the compression for that patch will be: lower levels offer better compression time but worse compression ratio.
+
+When the process completes, you will find new files in your `Patches` folder (let's say your versions are 0.1.0 and 0.1.1):
+* patches_index.json file: it tracks down all patches you built
+* 0.1.0_0.1.1.json file: it contains metadata about the patch between version 0.1.0 and version 0.1.1
+* 0.1.0_0.1.1.zip file: it is a compressed archive that contains actual files needed to apply this patch 
+
+## Upload the first patch
+Upload `0.1.0_0.1.1.zip`, `0.1.0_0.1.1.json` and `patches_index.json` files on your web server. Remember to always upload `patches_index.json` everytime you upload a patch.
