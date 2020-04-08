@@ -5,7 +5,7 @@ I will refer to the `LauncherMinimal` scene in `MHLab/Patch/Launcher/Scenes`, bu
 
 To configure it, just find the `Launcher` game object: it contains a `Launcher` component. It should look like this:
 
-![Launcher component](https://github.com/manhunterita/PATCH/wiki_images/launcher_component.png)
+![Launcher component](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcher_component.png)
 
 Here you must set some information:
 * Remote URL: the HTTP address where you uploaded files previously
