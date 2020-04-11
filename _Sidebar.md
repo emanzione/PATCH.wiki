@@ -3,15 +3,21 @@
 
 [What is it?](https://github.com/manhunterita/PATCH/wiki/What-is-it%3F)
 
+***
+
 ### Getting started
 [The Admin Tool](https://github.com/manhunterita/PATCH/wiki/The-Admin-Tool)
 
 [The Launcher](https://github.com/manhunterita/PATCH/wiki/The-Launcher)
 
+***
+
 ### Customization
 [API & Customizations](https://github.com/manhunterita/PATCH/wiki/API-and-customizations)
 
 [Localization](https://github.com/manhunterita/PATCH/wiki/Localization)
+
+***
 
 ### Best practices
 [Strategies](https://github.com/manhunterita/PATCH/wiki/Updating-strategies)
