@@ -21,3 +21,5 @@
 
 ### Best practices
 [Strategies](https://github.com/manhunterita/PATCH/wiki/Updating-strategies)
+
+***
