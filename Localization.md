@@ -25,4 +25,4 @@ _context.LocalizedMessages = new YourAwesomeLanguageAdminLocalizedMessages();
 You can take a look at it in `AdminWindow.cs` script in `InitializeSettings` method.
 
 ## Contribute
-You can contribute to localize PATCH in your language: in this repository I exposed interfaces and other localization files in this [folder](https://github.com/manhunterita/PATCH/tree/master/Localization). Check it out and make a pull request!
+You can contribute to localize PATCH in your language: I exposed interfaces and other localization files in this [folder](https://github.com/manhunterita/PATCH/tree/master/Localization). Check it out and make a pull request!
