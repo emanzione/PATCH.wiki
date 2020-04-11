@@ -1,0 +1,1 @@
+Collect here all guidelines, strategies and best practices to handle updates and their delivery.
