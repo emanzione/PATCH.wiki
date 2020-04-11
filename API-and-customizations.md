@@ -35,3 +35,6 @@ _context = new UpdatingContext(settings, progress);
 _context.Logger = new MyLogger
 ```
 ## Checking if an update is available
+The `UpdatingContext` exposes `IsUpdateAvailable` method. It returns a bool if a new patch exists for the game.
+> ### Warning
+> If you call `IsUpdateAvailable` before the UpdatingContext's `Initialize`, you will get an exception.
