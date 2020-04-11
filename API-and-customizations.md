@@ -4,13 +4,7 @@ You can implement your own downloader for your Launcher, if needed. Just impleme
 ```csharp
 public sealed class MyDownloader : MHLab.Patch.Core.Client.IO.IDownloader
 {
-    public event DownloadProgressHandler ProgressChanged;
-    public event EventHandler DownloadComplete;
-
-    public void Download(string url, string destinationFolder)
-    {
-        throw new NotImplementedException();
-    }
+    // The code to implement IDownloader
 }
 ```
 
@@ -24,5 +18,20 @@ _updater.Downloader.ProgressChanged += DownloadProgressChanged;
 ```
 
 ## Use your own logger
+You can implement your own logger for your Launcher, if needed. Just implement `ILogger` interface in your own class as following:
 
+```csharp
+public sealed class MyLogger : MHLab.Patch.Core.Loggers.ILogger
+{
+    // The code to implement ILogger
+}
+```
+
+then inject it into the UpdatingContext:
+
+```csharp
+// This is taken from Launcher.cs, Initialize method.
+_context = new UpdatingContext(settings, progress);
+_context.Logger = new MyLogger
+```
 ## Checking if an update is available
