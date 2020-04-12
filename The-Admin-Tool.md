@@ -7,6 +7,8 @@ Before you can start updating your game, you have to perform some initialization
 ## Initialization
 Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initialize the workspace. If you now click on `Window > PATCH > Go to Workspace folder` or press `Alt + Shift + O` the workspace will open and you will see some new folders: `App`, `Builds`, `Patches`, `Updater`.
 
+![Window](https://github.com/manhunterita/PATCH/blob/master/wiki_images/window_admintool.png)
+
 > ### Commandline equivalent
 > Run the command `.\MHLab.Patch.Admin.exe --init`: this will initialize the workspace. You will find an `App` folder in the same folder.
 The `App` folder will contains your game's current files.
@@ -14,6 +16,8 @@ The `App` folder will contains your game's current files.
 ## The first version
 Now you just need to build your game. Once you done and built files are available, move all of them to the `App` folder.
 Go to `Admin Tool > Builds` and hit `Initial build` button.
+
+![Initial build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/initial_build.png)
 
 > ### Commandline equivalent
 > Run the command `.\MHLab.Patch.Admin.exe --build`
@@ -38,6 +42,8 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 
 Pick a release type accordingly to your needs and hit `Build new version` button. Again, after some computation the process will complete and you will find in your `Builds` folder a new version.
 
+![Second build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/second_build.png)
+
 > ### Hint
 > You can avoid to upload all versions you build. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the repair functionality. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch cannot be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is restored.
 > Remember: when you want to upload a new build, you must upload always version-specific files and folders (`0.1.1` folder and `build_0.1.1.json`, for example), but also the index file (`builds_index.json`). 
@@ -45,6 +51,8 @@ Pick a release type accordingly to your needs and hit `Build new version` button
 ## Generating the first patch
 At this point you have two versions of your game. It's time to generate a patch between them: in this way updating from the old version to the new one will be a breeze.
 Go to `Admin Tool > Patches`. Set the version from / version to (it is automatically set on last two versions, for your convenience) and the compression level, then hit `Build new patch` button.
+
+![New patch](https://github.com/manhunterita/PATCH/blob/master/wiki_images/new_patch.png)
 
 > ### Hint
 > The compression level can go from 1 to 9. It impacts how strong the compression for that patch will be: lower levels offer better compression time but worse compression ratio.
