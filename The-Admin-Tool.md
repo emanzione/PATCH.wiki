@@ -65,5 +65,8 @@ When the process completes, you will find new files in your `Patches` folder (le
 * 0.1.0_0.1.1.json file: it contains metadata about the patch between version 0.1.0 and version 0.1.1
 * 0.1.0_0.1.1.zip file: it is a compressed archive that contains actual files needed to apply this patch 
 
+> ### Commandline equivalent
+> Run the command `.\MHLab.Patch.Admin.exe --patch`
+
 ## Upload the first patch
 Upload `0.1.0_0.1.1.zip`, `0.1.0_0.1.1.json` and `patches_index.json` files on your web server. Remember to always upload `patches_index.json` everytime you upload a patch.
