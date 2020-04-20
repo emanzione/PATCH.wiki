@@ -20,6 +20,7 @@
 ***
 
 ### Best practices
+[Recommended software](https://github.com/manhunterita/PATCH/wiki/Recommended-softwares)
 [Strategies](https://github.com/manhunterita/PATCH/wiki/Updating-strategies)
 
 ***
