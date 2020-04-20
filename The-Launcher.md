@@ -40,6 +40,6 @@ PATCH also generated a compressed archive (it is in the root folder of PATCH wor
 Just upload the whole Updater folder to your web server. That's it! :)
 
 ## Testing the Launcher
-If you want to test the Launcher, just create a new folder and extract into it the content of the Launcher compressed archive.
+If you want to test the Launcher, **just create a new folder** and extract into it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
 
 Run the extracted executable and check that everything is acting like you expect!
