@@ -1,11 +1,11 @@
 The Launcher is what your client will run to update the game. It requires an initial configuration in order to work.
 
 ## Initialization
-I will refer to the `LauncherMinimal` scene in `MHLab/Patch/Launcher/Scenes`, but the configuration is similar for other clients (WPF, WinFroms, etc).
+I will refer to the `Launcher` scene in `MHLab/Patch/Launcher/Scenes`, but the configuration is similar for other clients (WPF, WinFroms, etc).
 
-To configure it, just find the `Launcher` game object: it contains a `Launcher` component. It should look like this:
+To configure it, just find the `LauncherData` game object: it contains a `LauncherData` component. It should look like this:
 
-![Launcher component](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcher_component.png)
+![Launcher data](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcherdata.png)
 
 Here you must set some information:
 * Remote URL: the HTTP address where you uploaded files previously
