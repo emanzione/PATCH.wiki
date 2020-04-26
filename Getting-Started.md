@@ -1,3 +1,8 @@
+## Forewords
+The whole documentation assumes you are working on `Windows`, so commands and everything else refer to its environment. If you work on a different OS, don't worry: the process is the same, very minor changes in commandline commands are needed.
+
+Also, it assumes you own the `PATCH - Updating System package` from Unity's Asset Store.
+
 ## Installation
 ### Unity
 Just import the package in your project into Unity Editor. After importing, your project should contain atleast these folders:
@@ -19,6 +24,10 @@ You may also need to deploy updates for the Launcher itself: so it also needs to
 ## Scenes
 The package comes with an example of a classic updating architecture. You can find sample scenes in `MHLab/Patch/Launcher/Scenes`:
 
-* **Launcher**. It is the scene that contains your Launcher logic and UI. It updates your game. In the hierarchy find a `LauncherData` game object: it contains settings for your Launcher script.
-* **PreGame**. It is the scene that contains your Launcher self-updating logic and UI. It updates your Launcher. You need to run it as first scene in your game. In the hierarchy find a `LauncherData` game object: it contains settings for your LauncherUpdater script.
+* **Launcher**. It is the scene that contains your Launcher logic and UI. It updates your game. In the hierarchy find a `LauncherData` game object: it contains settings for your `Launcher` script.
+* **PreGame**. It is the scene that contains your Launcher self-updating logic and UI. It updates your Launcher. You need to run it as first scene in your game. In the hierarchy find a `LauncherData` game object: it contains settings for your `LauncherUpdater` script.
 * **SampleGame**. It represents your game, it is just a placeholder.
+
+## Setting up
+To distribute updates you will need a web server or any other service that can serve files over `HTTP`. The Launcher's downloader does access files through direct URLs, like: `http://yourIP/yourFolder/yourFile.exe`, so make sure that your files host can serve them **correctly**!
+
