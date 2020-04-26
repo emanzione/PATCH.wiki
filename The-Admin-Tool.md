@@ -1,8 +1,4 @@
-Before you can start updating your game, you have to perform some initialization tasks. The whole documentation assumes you are working on Windows, so commands and everything else refers to its environment. If you are on a different OS don't worry: the process is the same, very minor changes in commandline commands are needed.
-
-> ### Requirements
-> You will need a web server that can serve files over HTTP. The Launcher's downloader does access files through direct URLs, like: http://yourIP/yourFolder/yourFile.exe, so make sure that your files host can serve them correctly!
-> You also will need the PATCH - Updating System package.
+Before you can start updating your game, you have to perform some initialization tasks.
 
 ## Initialization
 Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initialize the workspace. If you now click on `Window > PATCH > Go to Workspace folder` or press `Alt + Shift + O` the workspace will open and you will see some new folders: `App`, `Builds`, `Patches`, `Updater`.
