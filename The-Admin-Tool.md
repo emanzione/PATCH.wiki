@@ -10,7 +10,7 @@ Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initia
 The `App` folder will contains your game's current files.
 
 ## The first game version
-Now you just need to build your game normally. Once you done and built files are available, move all of them to the `App` folder (or build directly inside it).
+Now you just need to build your game as I explained [here](https://github.com/manhunterita/PATCH/wiki/Getting-Started#build-settings). Once you done and built files are available, move all of them to the `App` folder (or build directly inside it).
 Go to `Admin Tool > Builds` and hit `Initial build` button.
 
 ![Initial build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/initial_build.png)
