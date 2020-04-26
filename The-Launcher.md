@@ -1,16 +1,16 @@
 The Launcher is what your client will run to update the game. It requires an initial configuration in order to work.
 
 ## Initialization
-I will refer to the `Launcher` scene in `MHLab/Patch/Launcher/Scenes`, but the configuration is similar for other clients (WPF, WinFroms, etc).
+I will refer to the `Launcher` scene in `MHLab/Patch/Launcher/Scenes`, but the configuration is similar for other clients (WPF, WinForms, etc).
 
 To configure it, just find the `LauncherData` game object: it contains a `LauncherData` component. It should look like this:
 
 ![Launcher data](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcherdata.png)
 
 Here you must set some information:
-* Remote URL: the HTTP address where you uploaded files previously
-* Launcher Executable Name: the name of your Launcher executable, with the extension. In the screenshot you can see an example related to Windows's exe.
-* Game Executable Name: the name of your game executable, with the extension.
+* **Remote URL**: the HTTP address where you uploaded files previously
+* **Launcher Executable Name**: the name of your Launcher executable, with the extension. In the screenshot you can see an example related to Windows's exe.
+* **Game Executable Name**: the name of your game executable, with the extension.
 
 Other settings you see in the screenshot are just for UI management.
 
@@ -21,12 +21,12 @@ Other settings you see in the screenshot are just for UI management.
 If you are using the WPF Launcher, you can set Remote URL and other settings in `MainWindow.xaml.cs` in `CreateSettings` method.
 
 ## Customization
-LauncherMinimal and other scenes are just samples: you're encouraged to customize them. Also the Launcher.cs script is just a minimal sample of what you can do with the PATCH's API: feel free to edit it.
+Launcher and other scenes are just samples: you're encouraged to customize them. Also the Launcher.cs script is just a minimal sample of what you can do with the PATCH's API: feel free to edit it.
 
 The UI can be trivially customized with the Unity UI system (or with Visual Studio if you're using the WPF version).
 
 ## First launcher update
-When you are satisfied of your Launcher, it's time to build it. Place built files in `Updater` folder in your PATCH's workspace then go to `Admin Tool > Launcher`.
+When you are satisfied of your Launcher, it's time to build it as I explained [here](https://github.com/manhunterita/PATCH/wiki/Getting-Started#build-settings). Place built files in `Updater` folder in your PATCH's workspace then go to `Admin Tool > Launcher`.
 
 Here just insert the `Launcher archive name` and the `Compression level` and hit `Build Launcher update`.
 
@@ -37,9 +37,9 @@ When the process completes you will notice a new file in `Updater` folder: `upda
 PATCH also generated a compressed archive (it is in the root folder of PATCH workspace) that contains your Launcher, ready to be distributed to the clients.
 
 ## Uploading the first update
-Just upload the whole Updater folder to your web server. That's it! :)
+Just upload the whole `Updater` folder to your web server. That's it! :)
 
 ## Testing the Launcher
-If you want to test the Launcher, **just create a new folder** and extract into it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
+If you want to test the Launcher, **just create a new folder** and extract inside it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
 
 Run the extracted executable and check that everything is acting like you expect!
