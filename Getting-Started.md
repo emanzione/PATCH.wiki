@@ -29,5 +29,19 @@ The package comes with an example of a classic updating architecture. You can fi
 * **SampleGame**. It represents your game, it is just a placeholder.
 
 ## Setting up
-To distribute updates you will need a web server or any other service that can serve files over `HTTP`. The Launcher's downloader does access files through direct URLs, like: `http://yourIP/yourFolder/yourFile.exe`, so make sure that your files host can serve them **correctly**!
+To distribute updates you will need a web server or any other service that can serve files over `HTTP`. The Launcher's downloader can access files through direct URLs, like: `http://yourIP/yourFolder/yourFile.exe`, so make sure that your files host serves them **correctly**!
+For testing purposes you can also use a local web server like [WAMP](https://sourceforge.net/projects/wampserver/).
 
+Decide what will be your **remote workspace** on your web server: I'll pick `http://localhost/patch/` folder.
+So fill `LauncherData` component with your settings in both `Launcher` and `PreGame` scenes.
+
+![Launcher Data](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcherdata.png)
+
+## Build settings
+When you build your Launcher, you have to **include** atleast the `Launcher` scene at `index 0`.
+
+![Launcher build settings](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcher_build_settings.png)
+
+When you build your Game, you have to **include** the `PreGame` scene at `index 0`.
+
+![Game build settings](https://github.com/manhunterita/PATCH/blob/master/wiki_images/game_build_settings.png)
