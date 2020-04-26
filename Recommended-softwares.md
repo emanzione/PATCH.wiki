@@ -14,4 +14,4 @@ An installer software can help you on this. I recommend [InnoSetup](https://jrso
 To serve files you need to host them on a web service or you need to set up a web server. In the case you want to self-host your files on a web server, I usually recommend [Apache](https://httpd.apache.org/) or [nginx](https://nginx.org/en/).
 
 ### Local web servers
-If you want to install a local web server, preconfigured packages exist: check out [WAMP](https://sourceforge.net/projects/wampserver/) or [XAMPP](https://www.apachefriends.org/it/index.html).
+If you want to install a local web server for testing purposes, preconfigured packages exist: check out [WAMP](https://sourceforge.net/projects/wampserver/) or [XAMPP](https://www.apachefriends.org/it/index.html).
