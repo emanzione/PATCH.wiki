@@ -44,6 +44,6 @@ When you build your Launcher, you have to **include** atleast the `Launcher` sce
 
 ![Launcher build settings](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcher_build_settings.png)
 
-When you build your Game, you have to **include** the `PreGame` scene at `index 0`.
+When you build your Game, you have to **include** the `PreGame` scene at `index 0`. `SampleGame` represents your main game scene.
 
 ![Game build settings](https://github.com/manhunterita/PATCH/blob/master/wiki_images/game_build_settings.png)
