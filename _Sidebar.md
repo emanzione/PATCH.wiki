@@ -6,6 +6,8 @@
 ***
 
 ### Getting started
+[Installation](https://github.com/manhunterita/PATCH/wiki/Installation)
+
 [The Admin Tool](https://github.com/manhunterita/PATCH/wiki/The-Admin-Tool)
 
 [The Launcher](https://github.com/manhunterita/PATCH/wiki/The-Launcher)
