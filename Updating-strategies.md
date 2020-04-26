@@ -38,3 +38,5 @@ You will now generate 4 patches again:
 * `0.1.2` to `0.1.5`
 * `0.1.3` to `0.1.5`
 * `0.1.4` to `0.1.5`
+
+Again: single step update for your users!
