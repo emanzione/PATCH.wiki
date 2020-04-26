@@ -40,3 +40,9 @@ You will now generate 4 patches again:
 * `0.1.4` to `0.1.5`
 
 Again: single step update for your users!
+
+## Automatization
+All these steps above can be hard to do manually every time. That's why I highly suggest to prepare a deployment pipeline.
+You can prepare a script on your own or you can take advantage of stuff like Jenkins, GitHub Actions, GitLab CICD, etc.
+
+In the PATCH package you can find a commandline utility that perfectly suits this task.
