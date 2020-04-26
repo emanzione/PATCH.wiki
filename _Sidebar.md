@@ -12,7 +12,7 @@
 
 ***
 
-### Customization
+### Advanced
 [API & Customizations](https://github.com/manhunterita/PATCH/wiki/API-and-customizations)
 
 [Localization](https://github.com/manhunterita/PATCH/wiki/Localization)
