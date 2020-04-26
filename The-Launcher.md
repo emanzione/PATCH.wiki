@@ -43,3 +43,5 @@ Just upload the whole `Updater` folder to your web server. That's it! :)
 If you want to test the Launcher, **just create a new folder** and extract inside it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
 
 Run the extracted executable and check that everything is acting like you expect!
+
+After the first run, your Launcher downloaded your game in the `Game` subfolder. From now on you can run directly your game: the `PreGame` scene will check if any update is available and - if so - it will run the Launcher for updates.
