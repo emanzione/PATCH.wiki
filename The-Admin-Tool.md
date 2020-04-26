@@ -13,8 +13,8 @@ Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initia
 > Run the command `.\MHLab.Patch.Admin.exe --init`: this will initialize the workspace. You will find an `App` folder in the same folder.
 The `App` folder will contains your game's current files.
 
-## The first version
-Now you just need to build your game. Once you done and built files are available, move all of them to the `App` folder.
+## The first game version
+Now you just need to build your game normally. Once you done and built files are available, move all of them to the `App` folder (or build directly inside it).
 Go to `Admin Tool > Builds` and hit `Initial build` button.
 
 ![Initial build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/initial_build.png)
