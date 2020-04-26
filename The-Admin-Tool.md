@@ -27,7 +27,7 @@ After the computation, you will notice new files and folder spawned in your `Bui
 It's a good time to upload files! Upload `0.1.0` folder, `builds_index.json` and `build_0.1.0.json` files on your web server. 
 
 > ### Hint
-> To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://127.0.0.1/MyGame/`, we will navigate on `http://127.0.0.1/MyGame/Builds/builds_index.json`. It should return a JSON string.
+> To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://localhost/patch/`, we will navigate on `http://localhost/patch/Builds/builds_index.json`. The browser now should show a JSON string.
 
 ## The second version
 When you made enough changes to your game and you want to deploy a new version, just build your game again and put it in `App` folder. Go to `Admin Tool > Builds` again. This time you can notice that more options exist.
@@ -35,6 +35,9 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 * `Patch release`: with a previous version number of 2.3.6, a patch release will change the version number to 2.3.7. It is used for very little changes, hotfixes and similar stuff.
 * `Minor release`: with a previous version number of 2.3.6, a minor release will change the version number to 2.4.0. It is used for minor changes or additions to the existing functionalities.
 * `Major release`: with a previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
+
+> ### Warning
+> The Release type `Patch release` has nothing in common with the ability to generate a patch between two game versions. It is just a way to regulate the version number!
 
 Pick a release type accordingly to your needs and hit `Build new version` button. Again, after some computation the process will complete and you will find in your `Builds` folder a new version.
 
@@ -44,8 +47,9 @@ Pick a release type accordingly to your needs and hit `Build new version` button
 > You can use the command `.\MHLab.Patch.Admin.exe --build patch` or `.\MHLab.Patch.Admin.exe --build minor` or `.\MHLab.Patch.Admin.exe --build major`
 
 > ### Hint
-> You can avoid to upload all versions you build. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the repair functionality. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch cannot be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is restored.
-> Remember: when you want to upload a new build, you must upload always version-specific files and folders (`0.1.1` folder and `build_0.1.1.json`, for example), but also the index file (`builds_index.json`). 
+> You can avoid to upload all versions you built. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the **repair functionality**. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch **cannot** be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is **restored**.
+> The repairer also runs if the client's version is really old. Really old = the current version does not exist on the server and the 
+> **Remember**: when you want to upload a new build, you must upload always version-specific files and folders (`0.1.1` folder and `build_0.1.1.json`, for example), but also the index file (`builds_index.json`). 
 
 ## Generating the first patch
 At this point you have two versions of your game. It's time to generate a patch between them: in this way updating from the old version to the new one will be a breeze.
@@ -62,7 +66,7 @@ When the process completes, you will find new files in your `Patches` folder (le
 * 0.1.0_0.1.1.zip file: it is a compressed archive that contains actual files needed to apply this patch 
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe --patch`
+> Run the command `.\MHLab.Patch.Admin.exe --patch`. It will generate a patch between your latest two versions. Run the command `.\MHLab.Patch.Admin.exe --patch 0.1.0 0.1.1` instead to specify which versions you want to target.
 
 ## Upload the first patch
 Upload `0.1.0_0.1.1.zip`, `0.1.0_0.1.1.json` and `patches_index.json` files on your web server. Remember to always upload `patches_index.json` everytime you upload a patch.
