@@ -32,9 +32,24 @@ then inject it into the UpdatingContext:
 ```csharp
 // This is taken from Launcher.cs, Initialize method.
 _context = new UpdatingContext(settings, progress);
-_context.Logger = new MyLogger
+_context.Logger = new MyLogger();
 ```
 ## Checking if an update is available
-Normally the Launcher automatically starts the updating process, but for your convenience (and for customization purposes) the `UpdatingContext` exposes `IsUpdateAvailable` method. It returns a bool if a new patch exists for the game.
+Normally the Launcher sample script automatically starts the updating process, but for your convenience (and for customization purposes) some methods are exposed.
+
+```csharp
+var repairer = new Repairer(_context);
+repairer.IsRepairNeeded();
+// It will return true if a repair is needed
+```
+
+```csharp
+var updater = new Updater(_context);
+updater.IsUpdateAvailable();
+// It will return true if a patch is available
+```
+
+Also, the `UpdatingContext` has the `IsDirty` property: you can check if it is set on true. If it is, a restart is recommended.
+
 > ### Warning
-> If you call `IsUpdateAvailable` before the UpdatingContext's `Initialize`, you will get an exception.
+> If you call those methods before the UpdatingContext's `Initialize`, you will get an exception.
