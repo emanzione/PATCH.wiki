@@ -53,3 +53,21 @@ Also, the `UpdatingContext` has the `IsDirty` property: you can check if it is s
 
 > ### Warning
 > If you call those methods before the UpdatingContext's `Initialize`, you will get an exception.
+
+## Update steps
+You can queue your custom update steps in the PATCH's updating pipeline. The `UpdatingContext` exposes the `RegisterUpdateStep` method. It accepts an `IUpdater` (`PatchUpdater`, `Repairer` and `Updater` are all `IUpdater` and are all queued in the updating pipeline).
+
+```csharp
+public sealed class MyUpdaterStep : IUpdater
+{
+   // The code to implement IUpdater
+}
+
+_context.RegisterUpdaterStep(new MyUpdaterStep());
+```
+
+You can find the sample usage in `Launcher.cs` and `LauncherUpdater.cs`, in `Initialize` method.
+
+Remember that the order matters when you register an IUpdater: it is the same order they will execute. All steps are executed when you call `_context.Update()`.
+
+You can also register to the `PerformedStep` event on `_context.Runner.PerformedStep`. It is executed every time a step in the pipeline completes.
