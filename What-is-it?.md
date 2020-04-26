@@ -11,6 +11,8 @@ It is fully compatible with .NET Core, so it can run on all platforms .NET Core 
 * fully customizable UI
 * no server-side code required: a normal HTTP server is enough
 * sequential and non-sequential patches processing
+* shortest path calculation for updates
+* detection of very old versions with full-repair triggering
 * self-update functionality
 
 ## Admin tools
