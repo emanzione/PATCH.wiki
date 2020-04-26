@@ -10,7 +10,7 @@ Normally the repair functionality checks for files validity based on metadata st
 A full repair just repairs your user's game to the latest available version, without the need of **applying patches**. It requires your user to fully redownload the latest version of your game, but it is a **safe tradeoff** when a user does not play for so long periods of time.
 
 ## One-step updates
-Another thing you may want to solve is the following situation: if your user does not play so often, but they still are out of full repair range, they will probably end up applying up to **X - 1** patches. 
+Another thing you may want to solve is the following situation: if your user does not play so often, but they still are out of full repair range, they will probably end up applying up to **`X - 1`** patches. 
 
 It requires time and it is boring. And you don't want your users to be bored.
 
@@ -41,7 +41,7 @@ You will now generate 4 patches again:
 
 Again: single step update for your users!
 
-## Automatization
+## Automation
 All these steps above can be hard to do manually every time. That's why I highly suggest to prepare a deployment pipeline.
 You can prepare a script on your own or you can take advantage of stuff like Jenkins, GitHub Actions, GitLab CICD, etc.
 
