@@ -25,7 +25,7 @@ You may also need to deploy updates for the Launcher itself: so it also needs to
 The package comes with an example of a classic updating architecture. You can find sample scenes in `MHLab/Patch/Launcher/Scenes`:
 
 * **Launcher**. It is the scene that contains your Launcher logic and UI. It updates your game. In the hierarchy find a `LauncherData` game object: it contains settings for your `Launcher` script.
-* **PreGame**. It is the scene that contains your Launcher self-updating logic and UI. It updates your Launcher. You need to run it as first scene in your game. In the hierarchy find a `LauncherData` game object: it contains settings for your `LauncherUpdater` script.
+* **PreGame**. It is the scene that contains your Launcher self-updating logic and UI. It updates your Launcher. You need to set it as first scene in your game. In the hierarchy find a `LauncherData` game object: it contains settings for your `LauncherUpdater` script.
 * **SampleGame**. It represents your game, it is just a placeholder.
 
 ## Setting up
