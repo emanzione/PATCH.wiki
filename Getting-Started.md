@@ -37,6 +37,8 @@ So fill `LauncherData` component with your settings in both `Launcher` and `PreG
 
 ![Launcher Data](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcherdata.png)
 
+In `PreGame` scene you will also find the `LauncherUpdater` game object: set the `Scene To Load` property inside its `LauncherUpdater` component. It is the index of your game scene in your build settings.
+
 ## Build settings
 When you build your Launcher, you have to **include** atleast the `Launcher` scene at `index 0`.
 
