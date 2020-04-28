@@ -48,7 +48,7 @@ Pick a release type accordingly to your needs and hit `Build new version` button
 
 > ### Hint
 > You can avoid to upload all versions you built. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the **repair functionality**. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch **cannot** be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is **restored**.
-> The repairer also runs if the client's version is really old. Really old = the current version does not exist on the server and the 
+> The repairer also runs if the client's version is really old. Really old = the local version does not exist on the server and the smallest available version is bigger than the local version.
 > **Remember**: when you want to upload a new build, you must upload always version-specific files and folders (`0.1.1` folder and `build_0.1.1.json`, for example), but also the index file (`builds_index.json`). 
 
 ## Generating the first patch
