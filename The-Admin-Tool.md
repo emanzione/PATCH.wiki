@@ -24,7 +24,7 @@ After the computation, you will notice new files and folder spawned in your `Bui
 * `build_0.1.0.json` file, it contains metadata about the specific version
 
 ## Upload the first build
-It's a good time to upload files! Upload `0.1.0` folder, `builds_index.json` and `build_0.1.0.json` files on your web server. 
+It's a good time to upload files! Upload the `Builds` folder containing `0.1.0` folder, `builds_index.json` and `build_0.1.0.json` files on your web server. 
 
 > ### Hint
 > To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://localhost/patch/`, we will navigate on `http://localhost/patch/Builds/builds_index.json`. The browser now should show a JSON string.
