@@ -13,6 +13,7 @@ then inject it into the Updater/Repairer/PatcherUpdater:
 ```csharp
 // This is taken from Launcher.cs, Initialize method.
 _updater = new Updater(_context);
+_updater.Downloader = new MyDownloader();
 _updater.Downloader.DownloadComplete += DownloadComplete;
 _updater.Downloader.ProgressChanged += DownloadProgressChanged;
 ```
