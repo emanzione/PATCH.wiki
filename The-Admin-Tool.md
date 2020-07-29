@@ -36,6 +36,9 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 * `Minor release`: with a previous version number of 2.3.6, a minor release will change the version number to 2.4.0. It is used for minor changes or additions to the existing functionalities.
 * `Major release`: with a previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
 
+> ### Commandline equivalent
+> You can set the Release Type in the commandline too: `.\MHLab.Patch.Admin.exe --build` for a Patch Release, `.\MHLab.Patch.Admin.exe --build minor` for a Minor Release, `.\MHLab.Patch.Admin.exe --build major` for a Major Release.
+
 > ### Warning
 > The Release type `Patch release` has nothing in common with the ability to generate a patch between two game versions. It is just a way to regulate the version number!
 
