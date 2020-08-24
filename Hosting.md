@@ -1,4 +1,7 @@
-You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over HTTP or HTTPS and that can expose a direct file URL. This because PATCH dynamically builds URLs based on your builds/patches metadata. Some samples:
+You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over HTTP or HTTPS and that can expose a direct file URL. This because PATCH dynamically builds URLs based on your builds/patches metadata. 
+
+Some samples:
+
 `http://myCoolHostingService.com/patch/myfile.txt => valid`
 `https://myCoolHostingService.com/folder/myfile.txt => valid`
 `http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
