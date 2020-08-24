@@ -2,9 +2,9 @@ You can host PATCH artifacts (builds and patches) on your favorite hosting servi
 
 Some samples:
 
-`http://myCoolHostingService.com/patch/myfile.txt => valid`
-`https://myCoolHostingService.com/folder/myfile.txt => valid`
-`http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
+- `http://myCoolHostingService.com/patch/myfile.txt => valid`
+- `https://myCoolHostingService.com/folder/myfile.txt => valid`
+- `http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
 
 ## Hosting on GitHub
 You can use a repository on GitHub to host builds and patches for free. It does not require payments or fees.
