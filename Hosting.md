@@ -5,11 +5,15 @@ You can host PATCH artifacts (builds and patches) on your favorite hosting servi
 
 ## Hosting on GitHub
 You can use a repository on GitHub to host builds and patches for free. It does not require payments or fees.
+
 Let's make an example!
+
 Let's assume that my files are hosted at `https://github.com/manhunterita/PATCH`, on `master` branch. In this repo I have the classic PATCH folder structure, as explained previously in this doc:
+
 `https://github.com/manhunterita/PATCH/Builds/`
 `https://github.com/manhunterita/PATCH/Patches/`
 `https://github.com/manhunterita/PATCH/Updater/`
+
 In the Launcher's settings I can simply set as `Remote URL` the raw GitHub address: `https://raw.githubusercontent.com/manhunterita/PATCH/master/`.
 Normally you can obtain your URL by following this schema: `https://raw.githubusercontent.com/Username/RepositoryName/BranchName/`.
 
