@@ -1,4 +1,4 @@
-You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over HTTP or HTTPS and that can expose a direct file URL. This because PATCH dynamically builds URLs based on your builds/patches metadata. 
+You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over _**HTTP**_ or _**HTTPS**_ and that can expose a _**direct file URL**_. This because PATCH dynamically builds URLs based on your builds/patches metadata. 
 
 Some samples:
 
@@ -7,7 +7,7 @@ Some samples:
 - `http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
 
 ## Hosting on GitHub
-You can use a repository on GitHub to host builds and patches for free. It does not require payments or fees.
+You can use a repository on GitHub to host builds and patches for free. It does not require payments or fees and it has not bandwidth limits. It's perfect to start hacking into PATCH with no costs!
 
 Let's make an example!
 
