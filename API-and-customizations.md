@@ -53,7 +53,20 @@ updater.IsUpdateAvailable();
 Also, the `UpdatingContext` has the `IsDirty` property: you can check if it is set on true. If it is, a restart is recommended.
 
 > ### Warning
-> If you call those methods before the UpdatingContext's `Initialize`, you will get an exception.
+> If you call those methods before the UpdatingContext's `Initialize` call, you will get an exception.
+
+## Inspecting UpdatingContext
+You may be interested in knowing some information from the updating context, so you can show additional information or monitor what is happening under the hood.
+
+```csharp
+_context.CurrentVersion; // It contains the current local version. Useful if you want to display the current version.
+_context.PatchesPath; // It contains the shortest path for patches that needs to be applied to pull the latest version.
+_context.BuildsIndex; // It contains the metadata for builds on your server.
+_context.PatchesIndex; // It contains the metadata for patches on your server.
+```
+
+> ### Warning
+> If you inspect those properties before the UpdatingContext's `Initialize` call, you will get wrong/empty data.
 
 ## Update steps
 You can queue your custom update steps in the PATCH's updating pipeline. The `UpdatingContext` exposes the `RegisterUpdateStep` method. It accepts an `IUpdater` (`PatchUpdater`, `Repairer` and `Updater` are all `IUpdater` and are all queued in the updating pipeline).
