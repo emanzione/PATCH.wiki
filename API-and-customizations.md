@@ -63,6 +63,9 @@ _context.CurrentVersion; // It contains the current local version. Useful if you
 _context.PatchesPath; // It contains the shortest path for patches that needs to be applied to pull the latest version.
 _context.BuildsIndex; // It contains the metadata for builds on your server.
 _context.PatchesIndex; // It contains the metadata for patches on your server.
+_context.ExistingFiles; // It contains the metadata of all local tracked files.
+_context.CurrentBuildDefinition; // It contains the metadata of the current version.
+_context.CurrentUpdaterDefinition; // It contains the metadata of the updater.
 ```
 
 > ### Warning
