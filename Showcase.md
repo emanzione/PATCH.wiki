@@ -1,4 +1,4 @@
-If you are not yet convinced and you want to look at some real-world scenarios, PATCH is **successfully** used in production by multiple games and applications!
+If you are not yet convinced and you want to take a look at some real-world scenarios, PATCH is **successfully** used in production by multiple games and applications!
 
 I collected some of them in this (non-comprehensive) list. Of course, there are many more out there! If you want to be added to this list, just send me a message!
 
