@@ -3,6 +3,8 @@
 
 [What is it?](https://github.com/manhunterita/PATCH/wiki/What-is-it%3F)
 
+[Showcase](https://github.com/manhunterita/PATCH/wiki/Showcase)
+
 ***
 
 ### Getting started
