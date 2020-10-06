@@ -39,6 +39,9 @@ PATCH also generated a compressed archive (it is in the root folder of PATCH wor
 ## Uploading the first update
 Just upload the whole `Updater` folder to your web server. That's it! :)
 
+> ### Hint
+> Assuming your remote root is `http://localhost/patch/`, after the uploading we should be able to see the `Updater` folder at `http://localhost/patch/Updater` and with the browser we should be able to navigate to `http://localhost/patch/Updater/updater_index.json`.
+
 ## Testing the Launcher
 If you want to test the Launcher, **just create a new folder** and extract inside it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
 
