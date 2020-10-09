@@ -1,5 +1,47 @@
+## Use a different downloader
+PATCH can use different downloaders. If you own the `[BASIC]` version, you have access to the default `FileDownloader`. If you own the `[PRO]` version of PATCH, you will find additional downloaders: `SmartDownloader` and `DropboxDownloader`.
+You can switch between downloaders just by injecting it into the Updater/Repairer/PatcherUpdater/UpdatingContext, based on your needs.
+
+### FileDownloader
+It is the default downloader for PATCH, the only one included in the `[BASIC]` version. It is a sequential, single-threaded downloader. It downloads files one after another and follows a retry-based strategy if a download fails.
+
+It does not need to be injected, it is the default that PATCH uses.
+
+### SmartDownloader (`[PRO]` only)
+It is an _high performance_ downloader that targets on downloading a lot of files in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
+
+The downloading strategy it uses is the following: 
+
+- files to download are ordered starting from the smallest one
+- `X` downloading threads are started (where `X` is your `processors count - 1`)
+- downloading threads use a work-stealing strategy to download files
+
+This downloader also follows a retry-based strategy if a download fails.
+
+You can inject it in this way:
+```csharp
+_updater = new Updater(_context);
+_updater.Downloader = new SmartDownloader();
+_updater.Downloader.DownloadComplete += DownloadComplete;
+_updater.Downloader.ProgressChanged += DownloadProgressChanged;
+```
+
+### DropboxDownloader (`[PRO]` only)
+It is the same as the `SmartDownloader`, with same strategies, but for Dropbox.
+
+You can inject it in this way:
+```csharp
+_updater = new Updater(_context);
+_updater.Downloader = new DropboxDownloader()
+{
+   Credentials = new NetworkCredential(string.Empty, "your_dropbox_api_key")
+};
+_updater.Downloader.DownloadComplete += DownloadComplete;
+_updater.Downloader.ProgressChanged += DownloadProgressChanged;
+```
+
 ## Use your own downloader
-You can implement your own downloader for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
+In both `[BASIC]` and `[PRO]` versions you can also implement your own downloaders for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
 
 ```csharp
 public sealed class MyDownloader : MHLab.Patch.Core.Client.IO.IDownloader
@@ -8,7 +50,7 @@ public sealed class MyDownloader : MHLab.Patch.Core.Client.IO.IDownloader
 }
 ```
 
-then inject it into the Updater/Repairer/PatcherUpdater:
+then inject it into the Updater/Repairer/PatcherUpdater/UpdatingContext:
 
 ```csharp
 // This is taken from Launcher.cs, Initialize method.
