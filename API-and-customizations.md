@@ -5,7 +5,7 @@ You can switch between downloaders just by injecting it into the Updater/Repaire
 ### FileDownloader
 It is the default downloader for PATCH, the only one included in the `[BASIC]` version. It is a sequential, single-threaded downloader. It downloads files one after another and follows a retry-based strategy if a download fails.
 
-It does not need to be injected, it is the default that PATCH uses.
+It does not need to be injected, it is used by default.
 
 ### SmartDownloader (`[PRO]` only)
 It is an _high performance_ downloader that targets on downloading a lot of files in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
