@@ -21,6 +21,8 @@
 
 [Localization](https://github.com/manhunterita/PATCH/wiki/Localization)
 
+[Troubleshooting](https://github.com/manhunterita/PATCH/wiki/Troubleshooting)
+
 ***
 
 ### Best practices
