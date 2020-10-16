@@ -11,3 +11,8 @@ By default, web servers do not serve all mime types in production. PATCH tries t
 **Solution:** reach your web server's configuration and allow the serving of all mime types. If you are unsure about how to do it, just google the process to do it for your specific web server.
 
 ### Web cache
+In some cases, your web server may maintain a file cache (in particular if you are using a CDN) to optimize traffic and resource usage.
+
+**Context**: you modify existing remote files and when you access them through the browser you still see the old version.
+
+**Solution**: refreshing the cache should solve the problem.
