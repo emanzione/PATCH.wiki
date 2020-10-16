@@ -31,5 +31,3 @@
 [Strategies](https://github.com/manhunterita/PATCH/wiki/Updating-strategies)
 
 [Hosting](https://github.com/manhunterita/PATCH/wiki/Hosting)
-
-***
