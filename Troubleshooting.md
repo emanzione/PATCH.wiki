@@ -16,3 +16,10 @@ In some cases, your web server may maintain a file cache (in particular if you a
 **Context**: you modify existing remote files and when you access them through the browser you still see the old version.
 
 **Solution**: refreshing the cache should solve the problem.
+
+### Wrong files location
+PATCH requires you to set a remote root folder where searching for needed files. If files are not uploaded to the correct location, PATCH cannot find them.
+
+**Context**: PATCH cannot locate files and/or returns an error like `"Our servers are not responding"`
+
+**Solution**: double check your remote folders structure. In your remote folder you must have the same structure you have in `PATCHWorkspace` folder. Example: your remote folder is `http://localhost/patch`? PATCH expects to find builds in `http://localhost/patch/Builds/`, patches in `http://localhost/patch/Patches/` and updater in `http://localhost/patch/Updater/`.
