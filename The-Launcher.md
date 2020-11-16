@@ -15,7 +15,8 @@ Here you must set some information:
 Other settings you see in the screenshot are just for UI management.
 
 > ### Hint
-> If you need to deeper customize settings, take a look at the `Launcher.cs` script, in `CreateSettings` method. The `LauncherSettings` instance exposes multiple customizable settings you can tune to fit your needs.
+> If you need to deeper customize settings, take a look at the `LauncherBase.cs` script, in `CreateSettings` method. The `LauncherSettings` instance exposes multiple customizable settings you can tune to fit your needs.
+> `Launcher.cs` and `LauncherUpdater.cs` scripts also expose a method to configure settings: `OverrideSettings`. You can customize settings only for Launcher or PreGame in this method.
 
 ### Initialization on WPF
 If you are using the WPF Launcher, you can set Remote URL and other settings in `MainWindow.xaml.cs` in `CreateSettings` method.
