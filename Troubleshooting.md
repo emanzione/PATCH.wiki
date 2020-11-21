@@ -7,7 +7,8 @@ When you contact me to ask for help, please remember to attach:
 * PATCH logs (you can find them in `Logs/` folder)
 * The debug report that PATCH can generate in both Admin Tool and Launcher
 
-A simple _"it does not work, why?"_ won't help without logs!
+Also, try to describe the problem and how you triggered it!
+Just a simple _"it does not work, why?"_ won't help me to solve your issue quickly!
 
 ## Files cannot be downloaded
 You uploaded your files, but the web server seems to not serve them correctly.
