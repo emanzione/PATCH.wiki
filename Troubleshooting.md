@@ -1,5 +1,14 @@
 When integrating PATCH some problems may arise. In fact, it interacts with external services like web servers, so sometimes additional operations are needed.
 
+### How to ask for help
+When you contact me to ask for help, please remember to attach:
+
+* Unity Player logs (you can find them [here](https://docs.unity3d.com/Manual/LogFiles.html))
+* PATCH logs (you can find them in `Logs/` folder)
+* The debug report that PATCH can generate in both Admin Tool and Launcher
+
+A simple _"it does not work, why?"_ won't help without logs!
+
 ## Files cannot be downloaded
 You uploaded your files, but the web server seems to not serve them correctly.
 
