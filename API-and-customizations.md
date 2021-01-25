@@ -146,7 +146,8 @@ public class MySettingsOverride : SettingsOverride
 ```
 
 ```csharp
-/* MainWindow.xaml.cs@86 in Initialize() method, but if you are in Unity you can find it in Launcher.cs@19 and LauncherUpdater.cs@21 */
+/* MainWindow.xaml.cs@86 in Initialize() method.
+If you are in Unity you can find it in Launcher.cs@19 and LauncherUpdater.cs@21 */
 
 _context.OverrideSettings<MySettingsOverride>((originalSettings, settingsOverride) =>
 {
