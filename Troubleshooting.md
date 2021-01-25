@@ -19,6 +19,22 @@ The Launcher has a Debug Mode that should help with debugging. The Debug Mode ca
 
 Debug Mode enables the logging of the Debug level logs, but not only! It also allows you to see additional information about logs like the file from where the log has been sent, the method name, the line number.
 
+## Safe Mode
+**Context**: the Launcher can self-update to bring to your users new functionalities. But imagine pushing a new Launcher update, so you discover that you introduced a bug that prevents the Launcher from self-updating. Normally this means that the Launcher becomes useless and the final user needs to download manually the fixed Launcher from somewhere. Definitely unpleasant.
+
+The Safe Mode comes in handy exactly in this case. Your users can enable it on their local side by using the [settings overriding](https://github.com/manhunterita/PATCH/wiki/The-Launcher#settings-overriding) feature and enabling `PatcherUpdaterSafeMode`.
+
+When the Launcher runs with this option enabled, it will look at `http://RemoteUrl/Updater/updater_safemode_index.json` file. You can create the file manually for now. The expected content is:
+
+```json
+{
+   "ArchiveName": "my_safemode.zip",
+   "ExecutableToRun": "MHLab.Patch.Launcher.Wpf.exe",
+}
+```
+
+The Safe Mode will download and extract the content of the `http://RemoteUrl/Updater/my_safemode.zip` archive (_so remember to create and upload that archive!_) and will remove your old Launcher. When the process completes, the Safe Mode will run the executable stated in the ExecutableToRun field.
+
 ## Files cannot be downloaded
 You uploaded your files, but the web server seems to not serve them correctly.
 
