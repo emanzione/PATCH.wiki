@@ -132,3 +132,31 @@ You can find the sample usage in `Launcher.cs` and `LauncherUpdater.cs`, in `Ini
 Remember that the order matters when you register an IUpdater: it is the same order they will execute. All steps are executed when you call `_context.Update()`.
 
 You can also register to the `PerformedStep` event on `_context.Runner.PerformedStep`. It is executed every time a step in the pipeline completes.
+
+## Settings Overriding customization
+You can expand the settings you can override with the [Settings Overriding](https://github.com/manhunterita/PATCH/wiki/The-Launcher#settings-overriding) functionality. You just need to create a class and inherit from `SettingsOverride`, then you can add your own properties. Then you just need to change the generic parameter passed to the `UpdatingContext.OverrideSettings<TSettings>(Action<ILauncherSettings, TSettings> overrider)` method in your Launcher initialization. An example will explain it better!
+
+```csharp
+/* I create this new MySettingsOverride.cs */
+
+public class MySettingsOverride : SettingsOverride
+{
+   public bool EnableMyCoolOption { get; set; }
+}
+```
+
+```csharp
+/* MainWindow.xaml.cs@86 in Initialize() method, but if you are in Unity you can find it in Launcher.cs@19 and LauncherUpdater.cs@21 */
+
+_context.OverrideSettings<MySettingsOverride>((originalSettings, settingsOverride) =>
+{
+   originalSettings.DebugMode = settingsOverride.DebugMode;
+   originalSettings.PatcherUpdaterSafeMode = settingsOverride.PatcherUpdaterSafeMode;
+
+   // Here you can access your EnableMyCoolOption property and do whatever you want with it.
+   if (settingsOverride.EnableMyCoolOption)
+   {
+      // Do stuff...
+   }
+});
+```
