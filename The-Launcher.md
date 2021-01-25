@@ -49,3 +49,21 @@ If you want to test the Launcher, **just create a new folder** and extract insid
 Run the extracted executable and check that everything is acting like you expect!
 
 After the first run, your Launcher downloaded your game in the `Game` subfolder. From now on you can run directly your game: the `PreGame` scene will check if any update is available and - if so - it will run the Launcher for updates.
+
+## Settings Overriding
+Some settings can be changed for an already compiled Launcher just by creating a `settings.json` file near to your Launcher executable and declaring options you want to override.
+The content of the `settings.json` file should look like this:
+
+```json
+{
+   "DebugMode": true,
+   "PatcherUpdaterSafeMode": true
+}
+```
+
+This is the list of the available commands you can regulate:
+
+* `DebugMode`: enables the Debug Mode. You can find more information about it [here](https://github.com/manhunterita/PATCH/wiki/Troubleshooting#debug-mode).
+* `PatcherUpdaterSafeMode`: enables the Launcher's Safe Mode. It's a way to force the Launcher to replace itself with an arbitrary package that you can define on your server. The replacing will happen without any further questioning or check from the Launcher. This has the purpose of offering a way to fix Launchers that cannot self-update because of fatal errors/bugs in the previous self-update. Find more [here](https://github.com/manhunterita/PATCH/wiki/Troubleshooting#debug-mode).
+
+Having a `settings.json` file is optional. If the Launcher does not find it, default settings will be used.
