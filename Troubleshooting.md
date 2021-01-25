@@ -10,6 +10,15 @@ When you contact me to ask for help, please remember to attach:
 Also, try to describe the problem and how you triggered it!
 Just a simple _"it does not work, why?"_ won't help me to solve your issue quickly!
 
+## Debug Mode
+The Launcher has a Debug Mode that should help with debugging. The Debug Mode can be enabled in two ways:
+
+* building your Launcher in Debug
+* set the `UpdatingContext.Settings.DebugMode` flag on true
+* use the settings overrider to override the DebugMode flag
+
+Debug Mode enables the logging of the Debug level logs, but not only! It also allows you to see additional information about logs like the file from where the log has been sent, the method name, the line number.
+
 ## Files cannot be downloaded
 You uploaded your files, but the web server seems to not serve them correctly.
 
