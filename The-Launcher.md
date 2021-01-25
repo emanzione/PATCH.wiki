@@ -67,3 +67,4 @@ This is the list of the available options you can regulate:
 * `PatcherUpdaterSafeMode`: enables the Launcher's Safe Mode. It's a way to force the Launcher to replace itself with an arbitrary package that you can define on your server. The replacing will happen without any further questioning or check from the Launcher. This has the purpose of offering a way to fix Launchers that cannot self-update because of fatal errors/bugs in the previous self-update. Find more [here](https://github.com/manhunterita/PATCH/wiki/Troubleshooting#safe-mode).
 
 Having a `settings.json` file is optional. If the Launcher does not find it, default settings will be used.
+You can also customize and expand settings, just read how to do it [here](https://github.com/manhunterita/PATCH/wiki/API-and-customizations#settings-overriding-customization).
