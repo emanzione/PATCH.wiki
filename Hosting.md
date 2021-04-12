@@ -22,4 +22,4 @@ Normally you can obtain your URL by following this schema: `https://raw.githubus
 
 Here we go: you've set your Launcher for downloading from your GitHub repositories.
 
-> WARNING: some users are experiencing problems while hosting their files on GitHub. Some of these problems are: corrupted files or wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. If that's your case, choose a different host.
+> __*WARNING*__: some users are experiencing problems while hosting their files on GitHub. Some of these problems are: corrupted files or wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. If that's your case, choose a different host.
