@@ -21,3 +21,5 @@ In the Launcher's settings I can simply set as `Remote URL` the raw GitHub addre
 Normally you can obtain your URL by following this schema: `https://raw.githubusercontent.com/Username/RepositoryName/BranchName/`.
 
 Here we go: you've set your Launcher for downloading from your GitHub repositories.
+
+> WARNING: some users are experiencing problems while hosting their files on GitHub. Some of these problems are: corrupted files or wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. If that's your case, choose a different host.
