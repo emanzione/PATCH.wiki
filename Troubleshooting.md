@@ -57,4 +57,4 @@ PATCH requires you to set a remote root folder where searching for needed files.
 
 **Context**: PATCH cannot locate files and/or returns an error like `"Our servers are not responding"`
 
-**Solution**: double check your remote folders structure. In your remote folder you must have the same structure you have in `PATCHWorkspace` folder. Example: your remote folder is `http://localhost/patch`? PATCH expects to find builds in `http://localhost/patch/Builds/`, patches in `http://localhost/patch/Patches/` and updater in `http://localhost/patch/Updater/`.
+**Solution**: double check your remote folders structure. Your remote folder must have the same structure of `PATCHWorkspace` folder. Example: your remote folder is `http://localhost/patch`? PATCH expects to find builds in `http://localhost/patch/Builds/`, patches in `http://localhost/patch/Patches/` and updater in `http://localhost/patch/Updater/`.
