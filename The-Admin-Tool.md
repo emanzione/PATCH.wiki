@@ -24,10 +24,10 @@ After the computation, you will notice new files and folder spawned in your `Bui
 * `build_0.1.0.json` file, it contains metadata about the specific version
 
 ## Upload the first build
-It's a good time to upload files! Upload the `Builds` folder containing `0.1.0` folder, `builds_index.json` and `build_0.1.0.json` files on your web server. 
+It's a good time to upload files! Upload the `Builds` folder (containing `0.1.0` folder, `builds_index.json` and `build_0.1.0.json` files) to the `/Builds` folder on your web server.
 
 > ### Hint
-> To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://localhost/patch/`, we will navigate on `http://localhost/patch/Builds/builds_index.json`. The browser now should show a JSON string.
+> To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://localhost/patch/`, we will navigate on `http://localhost/patch/Builds/builds_index.json` (note the `/Builds` folder in the URL, which is the correct location where the Launcher will look for that file). The browser now should show a JSON string.
 
 ## The second version
 When you made enough changes to your game and you want to deploy a new version, just build your game again and put it in `App` folder. Go to `Admin Tool > Builds` again. This time you can notice that more options exist.
