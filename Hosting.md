@@ -7,6 +7,9 @@ Some samples:
 - `http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
 
 ## Hosting on GitHub
+
+> __*WARNING*__: some users are experiencing problems while hosting their files on GitHub. Some of these problems are: corrupted files or wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. This happens when Git LFS is involved (so: when your repository contains files bigger than a certain threshold). If that's your case, choose a different host.
+
 You can use a repository on GitHub to host builds and patches for free. It does not require payments or fees and it has not bandwidth limits. It's perfect to start hacking into PATCH with no costs!
 
 Let's make an example!
@@ -22,4 +25,15 @@ Normally you can obtain your URL by following this schema: `https://raw.githubus
 
 Here we go: you've set your Launcher for downloading from your GitHub repositories.
 
-> __*WARNING*__: some users are experiencing problems while hosting their files on GitHub. Some of these problems are: corrupted files or wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. If that's your case, choose a different host.
+## Hosting with other vendors
+
+For your convenience, here is a list of the major vendors (some of them are marked with `referral`, this means that by using that host you will support PATCH indirectly):
+
+- [Vultr](https://www.vultr.com/?ref=7545141) `[referral]`
+- [Digital Ocean](https://m.do.co/c/38439dffe8cd) `[referral]`
+- [Hetzner](https://www.hetzner.com/)
+- [Linode](https://www.linode.com/)
+- [AWS](https://aws.amazon.com/)
+- [Azure](https://azure.microsoft.com/)
+- [Google Cloud](https://cloud.google.com/)
+- [OVH](https://www.ovhcloud.com/)
