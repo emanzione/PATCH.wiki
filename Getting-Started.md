@@ -15,6 +15,12 @@ To check if it is correctly installed, go on `Window` menu and make sure you can
 
 Click on `Admin Tool` to start an in-editor tutorial! Follow it together with this Wiki!
 
+### WPF
+If you don't want to use Unity to build your Launcher, you can use the WPF version. You can find it inside the package you imported from the Asset Store at this location: `Assets\MHLab\Patch\Launcher\MHLab.Patch.Launcher.Wpf.7z` (for Basic) and `Assets\MHLab\Patch\MHLab.Patch.7z` (for Pro).
+Extract it in a folder outside of your Unity project and you are ready to open it with your .NET IDE (Visual Studio or Rider offer a good WPF Editor).
+
+If you are on Basic version, once you opened the project, your IDE will complain about missing projects. That's normal: it looks for some projects that only exist if you own the Pro version. No worries, you can replace them with the two DLLs contained in the archive: `MHLab.Patch.Core.Client.dll` and `MHLab.Patch.Core.dll`. Add them as dependencies and the IDE won't complain anymore!
+
 ## How does this updater work?
 Before we dive into the software itself, here is a little bit of theory. I know, I know: it is boring. But it is needed. In this way you completely understand what we are going to do here.
 
