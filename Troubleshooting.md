@@ -74,4 +74,4 @@ Some paths may be too long (in particular on Windows, not sure on other Operatin
 
 **Context**: the Launcher fails to store the files and the logs file shows an error that makes clear that the file cannot be stored or that the file cannot be found.
 
-**Solution:** check the length of your paths and make them shorter. For example: `C:\MyGame\myfile.txt` is 20 characters long.
+**Solution:** check the length of your paths and make them shorter. An example of how to measure the path length: `C:\MyGame\myfile.txt` is 20 characters long and it is valid.
