@@ -58,3 +58,20 @@ PATCH requires you to set a remote root folder where searching for needed files.
 **Context**: PATCH cannot locate files and/or returns an error like `"Our servers are not responding"`
 
 **Solution**: double check your remote folders structure. Your remote folder must have the same structure of `PATCHWorkspace` folder. Example: your remote folder is `http://localhost/patch`? PATCH expects to find builds in `http://localhost/patch/Builds/`, patches in `http://localhost/patch/Patches/` and updater in `http://localhost/patch/Updater/`.
+
+## Files cannot be stored locally
+Your launcher downloads the files, but the the update fails or you can't find the downloaded files on your disk.
+
+### No disk space available
+Your disk must have available space to download and store new files.
+
+**Context**: the Launcher complains about not enough disk space. If you disabled the disk space check on the Launcher, the Launcher simply fails to store the files.
+
+**Solution:** delete files and/or applications from your disk to free up enough space.
+
+### Paths are too long
+Some paths may be too long (in particular on Windows, not sure on other Operating Systems). In particular, Win32 API doesn't support paths longer than 256 characters.
+
+**Context**: the Launcher fails to store the files and the logs file shows an error that makes clear that the file cannot be stored or that the file cannot be found.
+
+**Solution:** check the length of your paths and make them shorter. For example: `C:\MyGame\myfile.txt` is 20 characters long.
