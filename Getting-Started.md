@@ -13,6 +13,8 @@ To check if it is correctly installed, go on `Window` menu and make sure you can
 
 ![Window](https://github.com/manhunterita/PATCH/blob/master/wiki_images/window_admintool.png)
 
+If you click on it, an in-editor tutorial starts! Follow it together with this Wiki!
+
 ## How does this updater work?
 Before we dive into the software itself, a little bit of theory. I know, I know: it is boring. But it is needed. In this way you completely understand what we are going to do here.
 
