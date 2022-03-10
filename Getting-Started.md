@@ -16,10 +16,10 @@ To check if it is correctly installed, go on `Window` menu and make sure you can
 Click on `Admin Tool` to start an in-editor tutorial! Follow it together with this Wiki!
 
 ## How does this updater work?
-Before we dive into the software itself, a little bit of theory. I know, I know: it is boring. But it is needed. In this way you completely understand what we are going to do here.
+Before we dive into the software itself, here is a little bit of theory. I know, I know: it is boring. But it is needed. In this way you completely understand what we are going to do here.
 
 When you develop a game or an application, you also want the ability to deploy updates and fixes for it.
-There are multiple ways you can deliver updates for your software, but the most intuitive one in my opinion is the classic **Launcher**. The Launcher is a software that is **not embedded** into your own application/game: it is standalone and it is started **before** your game. It repairs corrupted/damaged files, it checks for updates, it applies updates, then it starts your game if everything is ready.
+There are multiple ways you can deliver updates for your software, but the most intuitive one in my opinion is the classic **Launcher**. The Launcher is a software that is **not embedded** into your own application/game: it is standalone and it runs **before** your game. It repairs corrupted/damaged files, it checks for updates, it applies updates, then it starts your game if everything is ready.
 
 You may also need to deploy updates for the Launcher itself: so it also needs to **self-update**. In this package I propose two ways of self-updating: one for Unity and one for WPF.
 
@@ -40,6 +40,9 @@ So fill `LauncherData` component with your settings in both `Launcher` and `PreG
 ![Launcher Data](https://github.com/manhunterita/PATCH/blob/master/wiki_images/launcherdata.png)
 
 In `PreGame` scene you will also find the `LauncherUpdater` game object: set the `Scene To Load` property inside its `LauncherUpdater` component. It is the index of your game scene in your build settings.
+
+### WPF
+If you are on WPF, the configuration is a bit different. Of course you have no game objects. Open the `MainWindow.xaml.cs` and reach the `CreateSettings` method: modify its content to match your needs!
 
 ## Build settings
 When you build your Launcher, you have to **include** atleast the `Launcher` scene at `index 0`.
