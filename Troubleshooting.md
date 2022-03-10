@@ -62,6 +62,13 @@ PATCH requires you to set a remote root folder where searching for needed files.
 ## Files cannot be stored locally
 Your launcher downloads the files, but the the update fails or you can't find the downloaded files on your disk.
 
+### No permissions
+The Launcher's folder must be writable by the Launcher itself and by the user who runs the Launcher.
+
+**Context**: the Launcher fails on start and no logs files are generated. This highly suggests that the Launcher and the user have no privileges to create folders and files.
+
+**Solution:** set write privileges correctly for the Launcher and for the user. If you want to avoid this issue, store your Launcher and your game in a folder that the current user can already write to. For example: `C:\Users\myUser\AppData` (even known as `%APPDATA%`). Keep in mind that folders like `C:\Program Files` are protected/special folders and the current user cannot write there without additional permissions.
+
 ### No disk space available
 Your disk must have available space to download and store new files.
 
