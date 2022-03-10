@@ -1,7 +1,7 @@
 ## Forewords
 The whole documentation assumes you are working on `Windows`, so commands and everything else refer to its environment. If you work on a different OS, don't worry: the process is the same, very minor changes in commandline commands are needed.
 
-Also, it assumes you own the `PATCH - Updating System package` from Unity's Asset Store.
+Also, it assumes you own the `PATCH - Updating System` package` from Unity's Asset Store.
 
 ## Installation
 ### Unity
