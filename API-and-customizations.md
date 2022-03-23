@@ -22,10 +22,9 @@ This downloader also follows a retry-based strategy if a download fails.
 
 You can inject it in this way:
 ```csharp
-_updater = new Updater(_context);
-_updater.Downloader = new SmartDownloader();
-_updater.Downloader.DownloadComplete += DownloadComplete;
-_updater.Downloader.ProgressChanged += DownloadProgressChanged;
+_context = new UpdatingContext(settings, progress);
+_context.Downloader = new SmartDownloader(_context);
+_context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
 ### DropboxDownloader (`[PRO]` only)
@@ -33,13 +32,12 @@ It is the same as the `SmartDownloader`, with same strategies, but for Dropbox.
 
 You can inject it in this way:
 ```csharp
-_updater = new Updater(_context);
-_updater.Downloader = new DropboxDownloader()
+_context = new UpdatingContext(settings, progress);
+_context.Downloader = new DropboxDownloader(_context)
 {
    Credentials = new NetworkCredential(string.Empty, "your_dropbox_api_key")
 };
 _updater.Downloader.DownloadComplete += DownloadComplete;
-_updater.Downloader.ProgressChanged += DownloadProgressChanged;
 ```
 
 ## Use your own downloader
@@ -56,10 +54,9 @@ then inject it into the Updater/Repairer/PatcherUpdater/UpdatingContext:
 
 ```csharp
 // This is taken from Launcher.cs, Initialize method.
-_updater = new Updater(_context);
-_updater.Downloader = new MyDownloader();
-_updater.Downloader.DownloadComplete += DownloadComplete;
-_updater.Downloader.ProgressChanged += DownloadProgressChanged;
+_context= new UpdatingContext(settings, progress);
+_context.Downloader = new MyDownloader();
+_context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
 ## Use your own logger
