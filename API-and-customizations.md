@@ -1,8 +1,6 @@
 ## Use a different downloader
 PATCH can use different downloaders. If you own the `[BASIC]` version, you have access to the default `FileDownloader`. If you own the `[PRO]` version of PATCH, you will find additional downloaders: `SmartDownloader` and `DropboxDownloader`.
-You can switch between downloaders just by injecting it into the Updater/Repairer/PatcherUpdater/UpdatingContext, based on your needs.
-
-Downloaders can be mixed: you can use `SmartDownloader` for `Repairer` and `FileDownloader` for `Updater`, for example.
+You can switch between downloaders just by injecting it into the UpdatingContext, based on your needs.
 
 ### FileDownloader
 It is the default downloader for PATCH, the only one included in the `[BASIC]` version. It is a sequential, single-threaded downloader. It downloads files one after another and follows a retry-based strategy if a download fails.
@@ -10,7 +8,7 @@ It is the default downloader for PATCH, the only one included in the `[BASIC]` v
 It does not need to be injected, it is used by default.
 
 ### SmartDownloader (`[PRO]` only)
-It is an _high performance_ downloader that targets on downloading a lot of files in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
+It is a _high performance_ downloader that targets on downloading a lot of files in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
 
 The downloading strategy it uses is the following: 
 
