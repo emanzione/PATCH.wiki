@@ -37,3 +37,15 @@ For your convenience, here is a list of the major vendors (some of them are mark
 - [Azure](https://azure.microsoft.com/)
 - [Google Cloud](https://cloud.google.com/)
 - [OVH](https://www.ovhcloud.com/)
+
+## Hosting on Azure Blob Storage
+If you are hosting on Azure Blob Storage and you are using the `ChunkedDownloader` contained in the Pro version, you may experience some difficulties in downloading files. If that's the case, make sure to use the latest API schema (by default, it doesn't use the latest).
+To do that, in `https://portal.azure.com/` click on `Cloud Shell` and run this script (first change the `account-name` and the `key` to match your own credentials):
+
+```
+$ctx = New-AzureStorageContext -StorageAccountName <account-name> -StorageAccountKey <key>
+
+Update-AzureStorageServiceProperty -ServiceType Blob -DefaultServiceVersion 2021-04-10 -Context $ctx
+```
+
+This enables ranged and partial downloads, required for `ChunkedDownloader`.
