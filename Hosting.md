@@ -4,7 +4,7 @@ Some samples:
 
 - `http://myCoolHostingService.com/patch/myfile.txt => valid`
 - `https://myCoolHostingService.com/folder/myfile.txt => valid`
-- `http://myCoolHostingService.com/?file=jR2xl1D => unvalid`
+- `http://myCoolHostingService.com/?file=jR2xl1D => invalid`
 
 ## Hosting on GitHub
 
