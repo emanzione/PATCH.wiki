@@ -19,8 +19,13 @@ Other settings you see in the screenshot are just for UI management.
 > `Launcher.cs` and `LauncherUpdater.cs` scripts also expose a method to configure settings: `OverrideSettings`. You can customize settings only for Launcher or PreGame in this method.
 
 ### Initialization on WPF
-The WPF integration of PATCH can be found at `Assets\MHLab\Patch\Launcher` as `MHLab.Patch.Launcher.Wpf.7z` archive.
-Extract the project somewhere and open it with your IDE. If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Client.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project.
+The WPF integration of PATCH can be found at `Assets\MHLab\Patch\Launcher` as `MHLab.Patch.Launcher.Wpf.7z` archive (for Basic) and at `Assets\MHLab\Patch` as `MHLab.Patch.7z` (for Pro).
+Extract the project somewhere and open it with your IDE. You are now read to customize it.
+
+> ### Basic version additional step
+> If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Client.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project. Also, you will need to remove these two project dependencies from the project: 
+> ![image](https://user-images.githubusercontent.com/5389049/162210102-dcc34b8b-a24b-4f44-9eeb-7a8aba0bfa53.png)
+
 
 To customize the options of your WPF Launcher, you can set Remote URL and other settings in `MainWindow.xaml.cs` in `CreateSettings` method.
 
