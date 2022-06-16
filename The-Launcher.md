@@ -23,7 +23,7 @@ The WPF integration of PATCH can be found at `Assets\MHLab\Patch\Launcher` as `M
 Extract the project somewhere and open it with your IDE. You are now read to customize it.
 
 > ### Basic version additional step
-> If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Client.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project. Also, you will need to remove these two project dependencies from the project:
+> If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Client.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project. To add them as dependencies, just right click on `Dependencies` and select `Add dependency`, then browse for those DLLs. Also, you will need to remove these two project dependencies from the project:
 >
 > ![image](https://user-images.githubusercontent.com/5389049/162210102-dcc34b8b-a24b-4f44-9eeb-7a8aba0bfa53.png)
 
