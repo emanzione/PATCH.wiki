@@ -52,3 +52,12 @@ Update-AzureStorageServiceProperty -ServiceType Blob -DefaultServiceVersion 2021
 ```
 
 This enables ranged and partial downloads, required for `ChunkedDownloader`.
+
+## Using Cloudflare
+If you are using Cloudflare, you need to apply `cache-control: no-transform` for you files (take a look [here](https://support.cloudflare.com/hc/en-us/articles/200168396-What-will-Cloudflare-compress-)) to avoid compression.
+
+If you are using Caching, you need to apply `Cache Everything` and for every file bigger than the maximum allowed size for your plan, you need to apply `cache-control: no-store`.
+
+## Hosting on Cloudflare R2
+If you are hosting on Cloudflare R2, your Cloudflare Worker will need to support ranged download if you plan to use `ChunkedDownloader`. You can use `AWS CLI` for uploading your files (it uses an S3-compatible API).
+You can't upload files bigger than 5GB, so keep that in mind when you build your game.
