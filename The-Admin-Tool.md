@@ -6,7 +6,7 @@ Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initia
 ![Window](https://github.com/manhunterita/PATCH/blob/master/wiki_images/window_admintool.png)
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe --init`: this will initialize the workspace. You will find an `App` folder in the same folder.
+> Run the command `.\MHLab.Patch.Admin.exe init`: this will initialize the workspace. You will find an `App` folder in the same folder.
 The `App` folder will contains your game's current files.
 
 > ### Using the Admin CLI
