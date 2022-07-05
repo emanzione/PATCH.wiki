@@ -41,7 +41,7 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 * `Major release`: with a previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
 
 > ### Commandline equivalent
-> You can set the Release Type in the commandline too: `.\MHLab.Patch.Admin.exe --build` for a Patch Release, `.\MHLab.Patch.Admin.exe --build minor` for a Minor Release, `.\MHLab.Patch.Admin.exe --build major` for a Major Release.
+> You can set the Release Type in the commandline too: `.\MHLab.Patch.Admin.exe build` for a Patch Release, `.\MHLab.Patch.Admin.exe build minor` for a Minor Release, `.\MHLab.Patch.Admin.exe build major` for a Major Release.
 
 > ### Warning
 > The Release type `Patch release` has nothing in common with the ability to generate a patch between two game versions. It is just a way to regulate the version number!
@@ -51,7 +51,7 @@ Pick a release type accordingly to your needs and hit `Build new version` button
 ![Second build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/second_build.png)
 
 > ### Commandline equivalent
-> You can use the command `.\MHLab.Patch.Admin.exe --build patch` or `.\MHLab.Patch.Admin.exe --build minor` or `.\MHLab.Patch.Admin.exe --build major`
+> You can use the command `.\MHLab.Patch.Admin.exe build patch` or `.\MHLab.Patch.Admin.exe build minor` or `.\MHLab.Patch.Admin.exe build major`
 
 > ### Hint
 > You can avoid to upload all versions you built. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the **repair functionality**. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch **cannot** be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is **restored**.
@@ -73,7 +73,7 @@ When the process completes, you will find new files in your `Patches` folder (le
 * 0.1.0_0.1.1.zip file: it is a compressed archive that contains actual files needed to apply this patch 
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe --patch`. It will generate a patch between your latest two versions. Run the command `.\MHLab.Patch.Admin.exe --patch 0.1.0 0.1.1` instead to specify which versions you want to target.
+> Run the command `.\MHLab.Patch.Admin.exe patch`. It will generate a patch between your latest two versions. Run the command `.\MHLab.Patch.Admin.exe patch 0.1.0 0.1.1` instead to specify which versions you want to target.
 
 ## Upload the first patch
 Upload `0.1.0_0.1.1.zip`, `0.1.0_0.1.1.json` and `patches_index.json` files on your web server. Remember to always upload `patches_index.json` everytime you upload a patch. So if your Remote URL is `http:/localhost/patch`, you will upload your patch files at `http:/localhost/patch/Patches/`.
