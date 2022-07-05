@@ -19,7 +19,7 @@ Go to `Admin Tool > Builds` and hit `Initial build` button.
 ![Initial build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/initial_build.png)
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe --build`
+> Run the command `.\MHLab.Patch.Admin.exe build`
 
 After the computation, you will notice new files and folder spawned in your `Builds` folder:
 * `0.1.0` folder, it contains your game's files with some metadata about the version number
@@ -31,6 +31,7 @@ It's a good time to upload files! Upload the `Builds` folder (containing `0.1.0`
 
 > ### Hint
 > To test if your files are reachable by the Launcher, just navigate over them with a normal web browser. Assuming we uploaded files at `http://localhost/patch/`, we will navigate on `http://localhost/patch/Builds/builds_index.json` (note the `/Builds` folder in the URL, which is the correct location where the Launcher will look for that file). The browser now should show a JSON string.
+> You can also use the `Test Remote URL` button in LauncherData component to do the same!
 
 ## The second version
 When you made enough changes to your game and you want to deploy a new version, just build your game again and put it in `App` folder. Go to `Admin Tool > Builds` again. This time you can notice that more options exist.
