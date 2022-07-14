@@ -20,3 +20,5 @@ I collected some of them in this (non-comprehensive) list. Of course, there are 
 [A Glimpse of Luna](https://www.glimpse-luna.com/) by Paul Brothers GmbH
 
 [Deepspace](https://deepspace.game/) by Deepspace
+
+[Hexarchia](http://www.hexarchia.com/) by Overdroid S.R.L.
