@@ -41,7 +41,7 @@ When you are satisfied of your Launcher, it's time to build it as I explained [h
 Here just insert the `Launcher archive name` and the `Compression level` and hit `Build Launcher update`.
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe patcherUpdate`
+> Run the command `.\MHLab.Patch.Admin.exe launcherUpdate`
 
 When the process completes you will notice a new file in `Updater` folder: `updater_index.json`. It contains metadata for the Launcher update.
 PATCH also generated a compressed archive (it is in the root folder of PATCH workspace) that contains your Launcher, ready to be distributed to the clients.
