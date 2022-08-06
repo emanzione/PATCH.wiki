@@ -41,7 +41,7 @@ Before proceeding, you should take a look at `Release type`. It regulates how th
 * `Major release`: with a previous version number of 2.3.6, a major release will change the version number to 3.0.0. It is used for major changes/additions to the existing functionalities or for changes/additions that break the backward compatibility.
 
 > ### Commandline equivalent
-> You can set the Release Type in the commandline too: `.\MHLab.Patch.Admin.exe build` for a Patch Release, `.\MHLab.Patch.Admin.exe build minor` for a Minor Release, `.\MHLab.Patch.Admin.exe build major` for a Major Release.
+> You can set the Release Type in the commandline too: `.\MHLab.Patch.Admin.exe build` for a Patch Release, `.\MHLab.Patch.Admin.exe build -r minor` for a Minor Release, `.\MHLab.Patch.Admin.exe build -r major` for a Major Release. You can even pass in an explicit version number, if needed, for example: `.\MHLab.Patch.Admin.exe build -b 0.1.2`
 
 > ### Warning
 > The Release type `Patch release` has nothing in common with the ability to generate a patch between two game versions. It is just a way to regulate the version number!
@@ -51,7 +51,7 @@ Pick a release type accordingly to your needs and hit `Build new version` button
 ![Second build](https://github.com/manhunterita/PATCH/blob/master/wiki_images/second_build.png)
 
 > ### Commandline equivalent
-> You can use the command `.\MHLab.Patch.Admin.exe build patch` or `.\MHLab.Patch.Admin.exe build minor` or `.\MHLab.Patch.Admin.exe build major`
+> You can use the command `.\MHLab.Patch.Admin.exe build` or `.\MHLab.Patch.Admin.exe build -r minor` or `.\MHLab.Patch.Admin.exe build -r major`
 
 > ### Hint
 > You can avoid to upload all versions you built. Patches are enough to update your clients' game. Why would you want to upload a build, then? Because of the **repair functionality**. Patches can be applied only if the game files' state is correct. So if your client corrupts a file or tries to modify it, the patch **cannot** be applied. The repairer runs exactly for this reason: if a file is corrupted, the correct state is **restored**.
