@@ -53,7 +53,7 @@ Just upload the whole `Updater` folder to your web server. That's it! :)
 > Assuming your remote root is `http://localhost/patch/`, after the uploading we should be able to see the `Updater` folder at `http://localhost/patch/Updater` and with the browser we should be able to navigate to `http://localhost/patch/Updater/updater_index.json`.
 
 ## Testing the Launcher
-If you want to test the Launcher, **just create a new folder** and extract inside it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder!
+If you want to test the Launcher, **just create a new folder** and extract inside it the content of the Launcher compressed archive. **Don't** run your Launcher inside the `Updater` folder! The same is valid for game builds while they are in the Builds folder: don't run them directly!
 
 Run the extracted executable and check that everything is acting like you expect!
 
