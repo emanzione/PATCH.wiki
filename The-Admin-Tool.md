@@ -73,7 +73,7 @@ When the process completes, you will find new files in your `Patches` folder (le
 * 0.1.0_0.1.1.zip file: it is a compressed archive that contains actual files needed to apply this patch 
 
 > ### Commandline equivalent
-> Run the command `.\MHLab.Patch.Admin.exe patch`. It will generate a patch between your latest two versions. Run the command `.\MHLab.Patch.Admin.exe patch 0.1.0 0.1.1` instead to specify which versions you want to target.
+> Run the command `.\MHLab.Patch.Admin.exe patch`. It will generate a patch between your latest two versions. Run the command `.\MHLab.Patch.Admin.exe patch --from 0.1.0 --to 0.1.1` instead to specify which versions you want to target.
 
 ## Upload the first patch
 Upload `0.1.0_0.1.1.zip`, `0.1.0_0.1.1.json` and `patches_index.json` files on your web server. Remember to always upload `patches_index.json` everytime you upload a patch. So if your Remote URL is `http:/localhost/patch`, you will upload your patch files at `http:/localhost/patch/Patches/`.
