@@ -10,7 +10,7 @@ Go on `Window > PATCH > Admin Tool` or press `Alt + Shift + P`: this will initia
 The `App` folder will contains your game's current files.
 
 > ### Using the Admin CLI
-> If you want to use the Admin CLI, it can be found at `Assets\MHLab\Patch\Admin` as `MHLab.Patch.Admin.Commandline.7z` archive. Extract the project somewhere and open it with your IDE. If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Admin.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project. Then you can build it, the output will be the .exe file you can use.
+> If you want to use the Admin CLI, it can be found in the `Assets\MHLab\Patch\Admin\MHLab.Patch.Admin.Commandline.7z` archive (for Basic version) and in `Assets\MHLab\Patch\MHLab.Patch.zip` for Pro version). Extract the project somewhere and open it with your IDE. If you own the Basic version, you will need to add the two DLLs (`MHLab.Patch.Core.Admin.dll` and `MHLab.Patch.Core.dll`, contained in the archive) as dependencies of your project. Then you can build it, the output will be the .exe file you can use.
 
 ## The first game version
 Now you just need to build your game as I explained [here](https://github.com/manhunterita/PATCH/wiki/Getting-Started#build-settings). Once you done and built files are available, move all of them to the `App` folder (or build directly inside it) inside the PATCH's workspace.
