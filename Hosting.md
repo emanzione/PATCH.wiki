@@ -32,7 +32,7 @@ For your convenience, here is a list of the major vendors (some of them are mark
 - [Vultr](https://www.vultr.com/?ref=7545141) `[referral]`
 - [Digital Ocean](https://m.do.co/c/38439dffe8cd) `[referral]`
 - [Hetzner](https://www.hetzner.com/)
-- [Linode](https://www.linode.com/)
+- [Linode](https://www.linode.com/lp/refer/?r=ea445de33a29b73eca3b7421331d5332e3d42481) `[referral]`
 - [AWS](https://aws.amazon.com/)
 - [Azure](https://azure.microsoft.com/)
 - [Google Cloud](https://cloud.google.com/)
