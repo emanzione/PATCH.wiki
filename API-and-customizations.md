@@ -1,5 +1,5 @@
 ## Use a different downloader
-PATCH can use different downloaders. If you own the `[BASIC]` version, you have access to the default `FileDownloader`. If you own the `[PRO]` version of PATCH, you will find additional downloaders: `SmartDownloader` and `DropboxDownloader`.
+PATCH can use different downloaders. If you own the `[BASIC]` version, you have access to the default `FileDownloader`. If you own the `[PRO]` version of PATCH, you will find additional downloaders: `SmartDownloader`, `ChunkedDownloader` and `DropboxDownloader`.
 You can switch between downloaders just by injecting it into the UpdatingContext, based on your needs.
 
 ### FileDownloader
@@ -25,7 +25,31 @@ _context.Downloader = new SmartDownloader(_context);
 _context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
+### ChunkedDownloader (`[PRO]` only)
+It is a _high performance_, chunk-based downloader that targets on downloading a lot of chunks in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
+
+It uses the following downloading strategy: 
+
+- files to download are ordered starting from the smallest one
+- `X` downloading threads are started (where `X` is by default 32, but you can customize that)
+- files to download are divided into chunks
+- downloading threads use a work-stealing strategy to download chunks
+
+This downloader also follows a retry-based strategy if a download fails.
+
+Keep in mind that this downloader requires server-side support for the HTTP Range header (it performs partial downloads).
+
+You can inject it in this way:
+```csharp
+_context = new UpdatingContext(settings, progress);
+_context.Downloader = new ChunkedDownloader(_context);
+_context.Downloader.DownloadComplete += DownloadComplete;
+```
+
 ### DropboxDownloader (`[PRO]` only)
+```
+WARNING: after Dropbox changed their API, this requires some fixes and adjustments in order to work. Please, forgive me for that: I'll take a look at it as soon as possible.
+```
 It is the same as the `SmartDownloader`, with same strategies, but for Dropbox.
 
 You can inject it in this way:
