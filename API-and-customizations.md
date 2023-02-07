@@ -1,13 +1,13 @@
 ## Use a different downloader
-PATCH can use different downloaders. If you own the `[BASIC]` version, you have access to the default `FileDownloader`. If you own the `[PRO]` version of PATCH, you will find additional downloaders: `SmartDownloader`, `ChunkedDownloader` and `DropboxDownloader`.
+PATCH can use different downloaders. If you own the `Basic` version, you have access to the default `FileDownloader`. If you own the `Plus` version of PATCH, you will find additional downloaders: `SmartDownloader`, `ChunkedDownloader` and `DropboxDownloader`.
 You can switch between downloaders just by injecting it into the UpdatingContext, based on your needs.
 
 ### FileDownloader
-It is the default downloader for PATCH, the only one included in the `[BASIC]` version. It is a sequential, single-threaded downloader. It downloads files one after another and follows a retry-based strategy if a download fails.
+It is the default downloader for PATCH, the only one included in the `Basic` version. It is a sequential, single-threaded downloader. It downloads files one after another and follows a retry-based strategy if a download fails.
 
 It does not need to be injected, it is used by default.
 
-### SmartDownloader (`[PRO]` only)
+### SmartDownloader (`Plus` only)
 It is a _high performance_ downloader that targets on downloading a lot of files in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
 
 The downloading strategy it uses is the following: 
@@ -25,7 +25,7 @@ _context.Downloader = new SmartDownloader(_context);
 _context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
-### ChunkedDownloader (`[PRO]` only)
+### ChunkedDownloader (`Plus` only)
 It is a _high performance_, chunk-based downloader that targets on downloading a lot of chunks in a reduced amount of time. Very useful for the first time downloading, when the whole application needs to be fully downloaded.
 
 It uses the following downloading strategy: 
@@ -46,7 +46,7 @@ _context.Downloader = new ChunkedDownloader(_context);
 _context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
-### DropboxDownloader (`[PRO]` only)
+### DropboxDownloader (`Plus` only)
 ```
 WARNING: after Dropbox changed their API, this requires some fixes and adjustments in order to work. Please, forgive me for that: I'll take a look at it as soon as possible.
 ```
@@ -63,7 +63,7 @@ _updater.Downloader.DownloadComplete += DownloadComplete;
 ```
 
 ## Use your own downloader
-In both `[BASIC]` and `[PRO]` versions you can also implement your own downloaders for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
+In both `Basic` and `Plus` versions you can also implement your own downloaders for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
 
 ```csharp
 public sealed class MyDownloader : MHLab.Patch.Core.Client.IO.IDownloader
