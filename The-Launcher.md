@@ -19,7 +19,7 @@ Other settings you see in the screenshot are just for UI management.
 > `Launcher.cs` and `LauncherUpdater.cs` scripts also expose a method to configure settings: `OverrideSettings`. You can customize settings only for Launcher or PreGame in this method.
 
 ### Initialization on WPF
-The WPF integration of PATCH can be found at `Assets\MHLab\Patch\Launcher` as `MHLab.Patch.Launcher.Wpf.7z` archive (for Basic) and at `Assets\MHLab\Patch` as `MHLab.Patch.7z` (for Pro).
+The WPF integration of PATCH can be found at `Assets\MHLab\Patch\Launcher` as `MHLab.Patch.Launcher.Wpf.7z` archive (for Basic) and at `Assets\MHLab\Patch` as `MHLab.Patch.7z` (for Plus).
 Extract the project somewhere and open it with your IDE. You are now read to customize it.
 
 > ### Basic version additional step
