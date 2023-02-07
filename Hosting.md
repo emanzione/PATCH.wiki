@@ -42,7 +42,7 @@ For your convenience, here is a list of the major vendors (some of them are mark
 If you are hosting your files on AWS S3, remember to check the bucket's Amazon S3 Block Public Access settings and to grant Public Read Access to your files. Otherwise, your Launcher couldn't access your files.
 
 ## Hosting on Azure Blob Storage
-If you are hosting your files on Azure Blob Storage and you are using the `ChunkedDownloader` contained in the Pro version, you may experience some difficulties in downloading files. If that's the case, make sure to use the latest API schema (by default, it doesn't use the latest).
+If you are hosting your files on Azure Blob Storage and you are using the `ChunkedDownloader` contained in the `Plus` version, you may experience some difficulties in downloading files. If that's the case, make sure to use the latest API schema (by default, it doesn't use the latest).
 To do that, in `https://portal.azure.com/` click on `Cloud Shell` and run this script (first change the `account-name` and the `key` to match your own credentials):
 
 ```
