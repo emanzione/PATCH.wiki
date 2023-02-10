@@ -3,7 +3,7 @@ If you are not yet convinced and you want to take a look at some real-world scen
 I collected some of them in this (non-comprehensive) list. Of course, there are many more out there! If you want to be added to this list, just send me a message!
 
 ## Games List
-[Pirates of the Burning Sea](https://burningsea.com/en-US) by Vision Online Games
+[Pirates of the Burning Sea](https://burningsea.com/en) by Vision Online Games
 
 [Tillaris](https://tillaris.com/) by AEGIS
 
