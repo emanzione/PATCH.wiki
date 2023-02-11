@@ -5,20 +5,22 @@ I collected some of them in this (non-comprehensive) list. Of course, there are 
 ## Games List
 [Pirates of the Burning Sea](https://burningsea.com/en) by Vision Online Games
 
+[Ethereal: Clash of Souls](https://www.undyinggames.com/) by Undying Games
+
 [Deepspace](https://deepspace.game/) by Deepspace
 
 [MineSim](https://www.ap-minesim.com/) by APrograming
-
-[Tillaris](https://tillaris.com/) by AEGIS
-
-[Armies of Ganivar](https://armiesofganivar.com/) by Armies Of Ganivar, LLC
 
 [Armed and Gelatinous](http://arcade.armedandgelatinous.com/) by Three Flip Studios
 
 [TANKIGON](https://tankigon.com/) by TANKIGON
 
+[A Glimpse of Luna](https://www.glimpse-luna.com/) by Paul Brothers GmbH
+
 [Tennis Elbow 4](https://www.managames.com/Forum/topic15-30551.php) by Mana Games
 
-[A Glimpse of Luna](https://www.glimpse-luna.com/) by Paul Brothers GmbH
+[Tillaris](https://tillaris.com/) by AEGIS
+
+[Armies of Ganivar](https://armiesofganivar.com/) by Armies Of Ganivar, LLC
 
 [Hexarchia](http://www.hexarchia.com/) by Overdroid S.R.L.
