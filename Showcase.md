@@ -5,6 +5,8 @@ I collected some of them in this (non-comprehensive) list. Of course, there are 
 ## Games List
 [Pirates of the Burning Sea](https://burningsea.com/en) by Vision Online Games
 
+[Robocraft 2](https://www.robocraft2.com/) by Freejam
+
 [Ethereal: Clash of Souls](https://www.undyinggames.com/) by Undying Games
 
 [Deepspace](https://deepspace.game/) by Deepspace
