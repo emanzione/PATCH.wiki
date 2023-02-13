@@ -15,7 +15,7 @@ The Launcher has a Debug Mode that should help with debugging. The Debug Mode ca
 
 * building your Launcher in `Debug`
 * set the `UpdatingContext.Settings.DebugMode` flag on true
-* use the [settings overrider](https://github.com/manhunterita/PATCH/wiki/The-Launcher#settings-overriding) to override the `DebugMode` flag
+* use the [settings overrider](https://github.com/emanzione/PATCH/wiki/The-Launcher#settings-overriding) to override the `DebugMode` flag
 
 Debug Mode enables the logging of the Debug level logs, but not only! It also allows you to see additional information about logs like the file from where the log has been sent, the method name, the line number.
 
