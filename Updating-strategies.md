@@ -1,4 +1,6 @@
-PATCH requires builds and patches to be available on the server. This can waste a lot of space in the long term, in particular if your game is really big. That's why it is really important to plan a **good** and **maintainable strategy** to handle your updates.
+PATCH requires builds and patches to be available on the server. This could waste a lot of space in the long term, in particular if your game is really huge. Not only, this could have implications on how the content is served to your users.
+
+That's why it is really important to plan a **good** and **maintainable strategy** to handle your updates.
 
 ## The problem
 Nobody stops you from having just a single build uploaded on your server, then you only upload patches. But let's analyze the implications.
@@ -6,15 +8,15 @@ Builds are like snapshots of your game at a given time. Patches are the diff tha
 
 Now, let's analyze some problematic scenarios.
 
-Context: let's say we have build 0.1.0 and 50 patches (that we assume to be sequential), up to version 0.50.0, on the server.
+Context: let's say we have build `0.1.0` and 50 patches (that we assume to be sequential), up to version `0.50.0`, on the server.
 
 What happens when a new user wants to download your game?
-The Updater identifies the latest available build on the server (0.1.0), downloads it, then it checks for the shortest patch path. The shortest patch path in this case is composed by 50 patches. So your user must go through 50 patches to obtain the latest build (0.50.0) of your game.
+The Updater identifies the latest available build on the server (`0.1.0`), downloads it, then it checks for the shortest patch path. The shortest patch path in this case is composed by 50 patches. So your user must go through 50 patches to obtain the latest build (`0.50.0`) of your game.
 
-What happens when an user with an already existing build of your game (let's say 0.49.0) needs to repair the game?
-Same thing as before: the Updater identifies the latest available build to get a valid snapshot of your game and repairs to that. In this scenario, it would be 0.1.0. So the user will need to re-apply 50 patches even if they were already on 0.49.0.
+What happens when an user with an already existing build of your game (let's say `0.49.0`) needs to repair the game?
+Same thing as before: the Updater identifies the latest available build to get a valid snapshot of your game and repairs to that. In this scenario, it would be `0.1.0`. So the user will need to re-apply 50 patches even if they were already on `0.49.0`.
 
-So what is a decent solution to this problem?
+What could we do to mitigate this problem?
 
 ## Updates storage
 A good strategy would be to only store your **latest X builds** on your server, for example 5. Based on your storage and resources you can expand that X accordingly.
