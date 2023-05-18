@@ -22,7 +22,7 @@ While testing and developing your Updater, the suggested approach is to install 
 - [XAMPP](https://www.apachefriends.org/download.html)
 - [WAMP](https://www.wampserver.com/en/download-wampserver-64bits/)
 
-In a normal scenario, after the installation (and startup) of the local web server, you should be able to reach your files at `http[s]://localhost[:<your-port>/<your-file-path>` through a normal web browser.
+In a normal scenario, after the installation (and startup) of the local web server, you should be able to reach your files at `http[s]://localhost[:<your-port>]/<your-file-path>` through a normal web browser.
 
 For example, let's assume your local web server listens on port `8000` and you want to check if the PATCH files are reachable by the Updater. Open your web browser and point it at `http://localhost:8000/Builds/builds_index.json` (the address may vary depending on where you put your files and how you configured the web server): you should be able to see the content of the `builds_index.json` file.
 
@@ -46,7 +46,7 @@ Again, describing how these 3rd party services work is beyond the scope of this 
 - [OVH](https://www.ovhcloud.com/)
 - [Wasabi](https://wasabi.com/)
 
-Regardless the vendor, after the upload of your PATCH files on the service of choice, you should be able to reach your files at `http[s]://<your-service-address>[:<your-port>/<your-file-path>` through a normal web browser.
+Regardless the vendor, after the upload of your PATCH files on the service of choice, you should be able to reach your files at `http[s]://<your-service-address>[:<your-port>]/<your-file-path>` through a normal web browser.
 
 For example, let's assume you rent a VPS and installed a web server on it. Let's say that your VPS has the address `myCoolService.com`, the web server listens on port `8000` and you want to check if the PATCH files you uploaded before in the root folder of the web server are reachable by the Updater. To do that, open your web browser and point it at `http://myCoolService.com:8000/Builds/builds_index.json` (the address may vary depending on where you put your files and how you configured the web server): you should be able to see the content of the `builds_index.json` file.
 
