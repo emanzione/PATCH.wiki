@@ -9,7 +9,7 @@ Some samples:
 
 Additional info:
 - directory listing is not required
-- the downloaders can follow redirects
+- the PATCH's downloaders can follow redirects
 
 ## Hosting on your local computer
 
