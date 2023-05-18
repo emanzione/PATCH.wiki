@@ -7,12 +7,29 @@ Some samples:
 - `http://myCoolHostingService.com/?file=jR2xl1D` => NOT valid ❌
 
 Additional info:
- - directory listing is not required
- - the downloaders can follow redirects
+- directory listing is not required
+- the downloaders can follow redirects
+
+## Hosting on your local computer
+
+While testing and developing your Updater, the suggested approach is to install a web server on your local computer and connect PATCH to it. Describing how to install and configure a local web server is beyond the scope of this documentation, however - for your convenience - here is a list of web servers that you may find useful while testing locally:
+
+- [Caddy](https://caddyserver.com/) `suggested`
+- [nginx](https://www.nginx.com/)
+- [Apache](https://httpd.apache.org/)
+- [lighthttpd](https://www.lighttpd.net/)
+- [XAMPP](https://www.apachefriends.org/download.html)
+- [WAMP](https://www.wampserver.com/en/download-wampserver-64bits/)
 
 ## Hosting with the main cloud vendors
 
-For your convenience, here is a list of the major vendors (some of them are marked with `referral`, this means that by using that host you will support PATCH indirectly):
+When you are done with testing and you want to go live with your Updater, the local web server you configured will not be enough anymore. You will need to put your updates on a remote server in order for your users to be able to download them.
+
+To achieve this, you can:
+- install one of the previously mentioned web servers, but this time on a remote computer (you can rent one from one of the main vendors)
+- use an object storage service (from one of the main vendors)
+
+Again, describing how these 3rd party services work is beyond the scope of this documentation. However, for your convenience, here is a list of the major vendors (some of them are marked with `referral`, this means that by using that host you will support PATCH indirectly):
 
 - [Vultr](https://www.vultr.com/?ref=7545141) `[referral]`
 - [Digital Ocean](https://m.do.co/c/38439dffe8cd) `[referral]`
@@ -22,6 +39,7 @@ For your convenience, here is a list of the major vendors (some of them are mark
 - [Azure](https://azure.microsoft.com/)
 - [Google Cloud](https://cloud.google.com/)
 - [OVH](https://www.ovhcloud.com/)
+- [Wasabi](https://wasabi.com/)
 
 ## Hosting on AWS S3
 If you are hosting your files on AWS S3, remember to check the bucket's Amazon S3 Block Public Access settings and to grant Public Read Access to your files. Otherwise, your Launcher couldn't access your files.
