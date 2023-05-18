@@ -5,6 +5,7 @@ Some samples:
 - `http://myCoolHostingService.com/patch/Builds/0.1.0/Game/myGame.exe` => valid ✅
 - `https://myCoolHostingService.com/folder/myfile.txt` => valid ✅
 - `http://myCoolHostingService.com/?file=jR2xl1D` => NOT valid ❌
+- `http://myCoolHostingService.com/file.php?id=d7q3y&cache=false&token=a8d79e9d01ff` => NOT valid ❌
 
 Additional info:
 - directory listing is not required
