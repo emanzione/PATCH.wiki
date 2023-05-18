@@ -50,10 +50,10 @@ Regardless the vendor, after the upload of your PATCH files on the service of ch
 
 For example, let's assume you rent a VPS and installed a web server on it. Let's say that your VPS has the address `myCoolService.com`, the web server listens on port `8000` and you want to check if the PATCH files you uploaded before in the root folder of the web server are reachable by the Updater. To do that, open your web browser and point it at `http://myCoolService.com:8000/Builds/builds_index.json` (the address may vary depending on where you put your files and how you configured the web server): you should be able to see the content of the `builds_index.json` file.
 
-## Hosting on AWS S3
+### Using AWS S3
 If you are hosting your files on AWS S3, remember to check the bucket's Amazon S3 Block Public Access settings and to grant Public Read Access to your files. Otherwise, your Launcher couldn't access your files.
 
-## Hosting on Azure Blob Storage
+### Using Azure Blob Storage
 If you are hosting your files on Azure Blob Storage and you are using the `ChunkedDownloader` contained in the `Plus` version, you may experience some difficulties in downloading files. If that's the case, make sure to use the latest API schema (by default, it doesn't use the latest).
 To do that, in `https://portal.azure.com/` click on `Cloud Shell` and run this script (first change the `account-name` and the `key` to match your own credentials):
 
@@ -65,20 +65,20 @@ Update-AzureStorageServiceProperty -ServiceType Blob -DefaultServiceVersion 2021
 
 This enables ranged and partial downloads, required for `ChunkedDownloader`.
 
-## Using Cloudflare
+### Using Cloudflare
 If you are using Cloudflare, you need to apply `cache-control: no-transform` for you files (take a look [here](https://support.cloudflare.com/hc/en-us/articles/200168396-What-will-Cloudflare-compress-)) to avoid compression.
 
 If you are using Caching, you need to apply `Cache Everything` and for every file bigger than the maximum allowed size for your plan, you need to apply `cache-control: no-store`.
 
-## Hosting on Cloudflare R2
+### Using Cloudflare R2
 If you are hosting on Cloudflare R2, your Cloudflare Worker will need to support ranged download if you plan to use `ChunkedDownloader`. You can use `AWS CLI` for uploading your files (it uses an S3-compatible API).
 You can't upload files bigger than 5GB, so keep that in mind when you build your game.
 
 ## ⚠️ Hosting on GitHub ⚠️
 
-> __*WARNING*__ ⚠️: this method has been reported as not working in the majority of cases. Use it at your own risk. The reported set of problems includes: corrupted files, wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. This happens when your repository contains files bigger than a certain threshold (so we assume that they are handled differently by the GitHub servers) and/or when Git LFS is involved. If that's your case, please consider choosing a different host.
+> ⚠️ __*WARNING*__: this method has been reported as not working in the majority of cases. Use it at your own risk. The reported set of problems includes: corrupted files, wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. This happens when your repository contains files bigger than a certain threshold (so we assume that they are handled differently by the GitHub servers) and/or when Git LFS is involved. If that's your case, please consider choosing a different host. ⚠️
 
-If you think the previous warning does not affect your specific case, you can use a repository on GitHub to host builds and patches for free. However, before you can start using it, we need to make some clarifications.
+If you think the previous warning does not affect your specific case, you can use a repository on GitHub to host builds and patches. However, before you start using it, we need to make some clarifications.
 
 Let's assume that my files are hosted at `https://github.com/emanzione/PATCH`, on `main` branch. In this repository I have the classic PATCH folder structure, as explained previously in this doc:
 
