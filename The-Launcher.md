@@ -1,4 +1,4 @@
-The Launcher is what your client will run to update the game. It requires an initial configuration in order to work.
+The `Launcher` (or `Updater`, both the terms can be used interchangeably) is what your user will run to update the game. It requires an initial configuration in order to work.
 
 ## Initialization
 I will refer to the `Launcher` scene in `MHLab/Patch/Launcher/Scenes`, but the configuration is similar for other clients (WPF, WinForms, etc).
