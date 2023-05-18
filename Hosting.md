@@ -1,8 +1,8 @@
-You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over _**HTTP**_ or _**HTTPS**_ and that can expose a _**direct URL**_ to the file. This because PATCH dynamically builds URLs based on your builds/patches metadata. 
+You can host PATCH artifacts (builds and patches) on your favorite hosting service. It works with every service that can serve files over _**HTTP**_ or _**HTTPS**_ and that can expose a _**direct URL**_ to the files. This is because PATCH dynamically builds URLs based on your builds/patches metadata and needs to concatenate file names to the target URL. 
 
 Some samples:
 
-- `http://myCoolHostingService.com/patch/myfile.txt` => valid ✅
+- `http://myCoolHostingService.com/patch/Builds/0.1.0/Game/myGame.exe` => valid ✅
 - `https://myCoolHostingService.com/folder/myfile.txt` => valid ✅
 - `http://myCoolHostingService.com/?file=jR2xl1D` => NOT valid ❌
 
@@ -20,6 +20,10 @@ While testing and developing your Updater, the suggested approach is to install 
 - [lighthttpd](https://www.lighttpd.net/)
 - [XAMPP](https://www.apachefriends.org/download.html)
 - [WAMP](https://www.wampserver.com/en/download-wampserver-64bits/)
+
+In a normal scenario, after the installation (and startup) of the local web server, you should be able to reach your files at `http[s]://localhost[:<your-port>/<your-file-path>` through a normal web browser.
+
+For example, let's assume your local web server listens on port `8000` and you want to check if the PATCH files are reachable by the Updater. Open your web browser and point it at `http://localhost:8000/Builds/builds_index.json` (the address may vary depending on where you put your files and how you configured the web server): you should be able to see the content of the `builds_index.json` file.
 
 ## Hosting with the main cloud vendors
 
@@ -40,6 +44,10 @@ Again, describing how these 3rd party services work is beyond the scope of this 
 - [Google Cloud](https://cloud.google.com/)
 - [OVH](https://www.ovhcloud.com/)
 - [Wasabi](https://wasabi.com/)
+
+Regardless the vendor, after the upload of your PATCH files on the service of choice, you should be able to reach your files at `http[s]://<your-service-address>[:<your-port>/<your-file-path>` through a normal web browser.
+
+For example, let's assume you rent a VPS and installed a web server on it. Let's say that your VPS has the address `myCoolService.com`, the web server listens on port `8000` and you want to check if the PATCH files you uploaded before in the root folder of the web server are reachable by the Updater. To do that, open your web browser and point it at `http://myCoolService.com:8000/Builds/builds_index.json` (the address may vary depending on where you put your files and how you configured the web server): you should be able to see the content of the `builds_index.json` file.
 
 ## Hosting on AWS S3
 If you are hosting your files on AWS S3, remember to check the bucket's Amazon S3 Block Public Access settings and to grant Public Read Access to your files. Otherwise, your Launcher couldn't access your files.
