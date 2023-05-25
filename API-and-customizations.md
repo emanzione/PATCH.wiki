@@ -47,20 +47,24 @@ _context.Downloader.DownloadComplete += DownloadComplete;
 ```
 
 ### DropboxDownloader (`Plus` only)
-```
-WARNING: after Dropbox changed their API, this requires some fixes and adjustments in order to work. Please, forgive me for that: I'll take a look at it as soon as possible.
-```
-It is the same as the `SmartDownloader`, with same strategies, but for Dropbox.
+
+It uses the same strategy as the `SmartDownloader`, but for Dropbox.
 
 You can inject it in this way:
 ```csharp
 _context = new UpdatingContext(settings, progress);
-_context.Downloader = new DropboxDownloader(_context)
+_context.Downloader = new DropboxDownloader(_context.FileSystem)
 {
-   Credentials = new NetworkCredential(string.Empty, "your_dropbox_api_key")
+   Credentials = new NetworkCredential(string.Empty, "<your Dropbox Access Token>")
 };
 _updater.Downloader.DownloadComplete += DownloadComplete;
+
+_networkChecker = new DropboxNetworkChecker()
+{
+   Credentials = _context.Downloader.Credentials
+};
 ```
+Note how both the Downloader and the NetworkChecker changed.
 
 ## Use your own downloader
 In both `Basic` and `Plus` versions you can also implement your own downloaders for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
