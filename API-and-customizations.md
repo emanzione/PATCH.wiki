@@ -67,6 +67,7 @@ _networkChecker = new DropboxNetworkChecker()
 Note how both the Downloader and the NetworkChecker changed.
 
 ## Use your own downloader
+
 In both `Basic` and `Plus` versions you can also implement your own downloaders for your Launcher, if needed. Just implement `IDownloader` interface in your own class as following:
 
 ```csharp
@@ -84,6 +85,18 @@ _context= new UpdatingContext(settings, progress);
 _context.Downloader = new MyDownloader();
 _context.Downloader.DownloadComplete += DownloadComplete;
 ```
+
+Also, note that some Downloaders must be paired with a custom NetworkChecker! Just implement `INetworkChecker` interface in your own class as following:
+
+```csharp
+public sealed class MyNetworkChecker : MHLab.Patch.Core.Client.IO.INetworkChecker
+{
+    // The code to implement INetworkChecker
+}
+```
+
+
+then use it into your Launcher!
 
 ## Use your own logger
 You can implement your own logger for your Launcher, if needed. Just implement `ILogger` interface in your own class as following:
