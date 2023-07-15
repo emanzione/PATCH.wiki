@@ -37,7 +37,7 @@ It uses the following downloading strategy:
 
 This downloader also follows a retry-based strategy if a download fails.
 
-Keep in mind that this downloader requires server-side support for the HTTP Range header (it performs partial downloads).
+Keep in mind that this downloader requires server-side support for the `HTTP Range` header (it performs partial downloads).
 
 You can inject it in this way:
 ```csharp
