@@ -19,6 +19,8 @@
 ### Advanced
 [API & Customizations](https://github.com/emanzione/PATCH/wiki/API-and-customizations)
 
+[Builds & Patches explanation](https://github.com/emanzione/PATCH/wiki/Builds-and-Patches)
+
 [Localization](https://github.com/emanzione/PATCH/wiki/Localization)
 
 [Troubleshooting](https://github.com/emanzione/PATCH/wiki/Troubleshooting)
