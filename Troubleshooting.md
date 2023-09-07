@@ -77,8 +77,10 @@ Your disk must have available space to download and store new files.
 **Solution:** delete files and/or applications from your disk to free up enough space.
 
 ### Paths are too long
-Some paths may be too long (in particular on Windows, not sure on other Operating Systems). In particular, Win32 API doesn't support paths longer than 256 characters.
+Some paths may be too long (in particular on Windows, not sure on other Operating Systems). In particular, Win32 API doesn't support paths longer than 256 characters if the registry flag `LongPathsEnabled` is not set.
 
 **Context**: the Launcher fails to store the files and the logs file shows an error that makes clear that the file cannot be stored or that the file cannot be found.
 
 **Solution:** check the length of your paths and make them shorter. An example of how to measure the path length: `C:\MyGame\myfile.txt` is 20 characters long and it is valid.
+
+**Solution 2:** enable the `LongPathsEnabled` flag on the target system. Follow this [article](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry#enable-long-paths-in-windows-10-version-1607-and-later).
