@@ -76,7 +76,7 @@ You can't upload files bigger than 5GB, so keep that in mind when you build your
 
 ## ⚠️ Hosting on GitHub ⚠️
 
-> ⚠️ __*WARNING*__: this method has been reported as not working in the majority of cases. Use it at your own risk. The reported set of problems includes: corrupted files, wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. This happens when your files' line endings pushed in the repository differ from what PATCH computed. This could be fixed by configuring Git to not modify the line endings on commit. If that's your case and you cannot fix it, please consider choosing a different host. ⚠️
+> ⚠️ __*WARNING*__: this method has been reported as not working in the majority of cases. Use it at your own risk. The reported set of problems includes: corrupted files, wrong-sized files, the Launcher and the PreGame just keep on restarting themselves in a loop, etc. This happens when your files' line endings pushed in the repository differ from what PATCH computed. This could be fixed by configuring Git to not modify the line endings on commit (for more info, search on Google or take a look [here](https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings). If that's your case and you cannot fix it, please consider choosing a different host. ⚠️
 
 If you think the previous warning does not affect your specific case, you can use a repository on GitHub to host builds and patches. However, before you start using it, we need to make some clarifications.
 
