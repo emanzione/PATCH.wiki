@@ -84,3 +84,16 @@ Some paths may be too long (in particular on Windows, not sure on other Operatin
 **Solution:** check the length of your paths and make them shorter. An example of how to measure the path length: `C:\MyGame\myfile.txt` is 20 characters long and it is valid.
 
 **Solution 2:** enable the `LongPathsEnabled` flag on the target system. Follow this [article](https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry#enable-long-paths-in-windows-10-version-1607-and-later).
+
+## When your game starts, it shows an error dialog
+
+When your Launcher starts your game, you are presented with a similar dialog:
+![Corrupted](https://github.com/emanzione/PATCH/blob/master/wiki_images/corrupted_game.png)
+
+**Context**: you uploaded your files, the Launcher successfully download the files and applied the patches.
+
+**Problem description**: your game files on your server are corrupted/partially corrupted. This can happen due to multiple reasons, but the most frequent one is: the upload process failed in some point.
+
+**Solution 1**: check your FTP client's settings and make sure that it transfers files in `binary` mode and NOT in `ASCII` or `automatic`.
+
+**Solution 2:** try re-uploading everything with a different FTP client. In particular, users using FileZilla experienced this issue more often. Try one of the suggested clients [here](https://github.com/emanzione/PATCH/wiki/Recommended-softwares#uploading).
