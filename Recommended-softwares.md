@@ -1,11 +1,6 @@
 ## Uploading
 To upload files on your web servers, you can use a simple FTP client. I recommend [WinSCP](https://winscp.net/eng/download.php) or [CoreFTP](http://www.coreftp.com/). 
 
-> ### Hint
-> If you are using FileZilla and you are experiencing problems (corrupted files, or your game can't start), try to re-upload everything with a different FTP client. A lot of my customers experienced troubles and corrupted files while using FileZilla.
->
-> ![Corrupted](https://github.com/manhunterita/PATCH/blob/master/wiki_images/corrupted_game.png)
-
 ## Installer
 When distributing your Launcher to your users, you also want to perform some setup tasks the very first time a player opens the Launcher.
 An installer software can help you on this. I recommend [InnoSetup](https://jrsoftware.org/isinfo.php) and [NSIS](https://nsis.sourceforge.io/Main_Page).
