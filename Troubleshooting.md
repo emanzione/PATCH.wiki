@@ -90,7 +90,7 @@ Some paths may be too long (in particular on Windows, not sure on other Operatin
 When your Launcher starts your game, you are presented with a similar dialog:
 ![Corrupted](https://github.com/emanzione/PATCH/blob/master/wiki_images/corrupted_game.png)
 
-**Context**: you uploaded your files, the Launcher successfully download the files and applied the patches.
+**Context**: you uploaded your files, the Launcher successfully downloaded the files and applied the patches.
 
 **Problem description**: your game files on your server are corrupted/partially corrupted. This can happen due to multiple reasons, but the most frequent one is: the upload process failed in some point.
 
